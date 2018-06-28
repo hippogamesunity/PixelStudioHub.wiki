@@ -5,7 +5,7 @@ Your working folder usually is:
 * _/storage/emulated/0/Pixel Studio/_
 * _/storage/sdcard0/Pixel Studio/_
 
-When your device is connected to PC don't forget to:
+When your device is connected to PC, don't forget to:
 * unlock your phone
 * enable USB File Transfer (Charging option may be selected by default)
 

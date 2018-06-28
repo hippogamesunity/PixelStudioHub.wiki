@@ -14,4 +14,4 @@ Open Explorer and select you phone's internal storage. The path can be like this
 
 ## Information for **iOS** users:
 Your life will be much harder =)
-The most simple way is to use Share from Main Menu. For example, you can send current project by email in any format: PSP, PNG or GIF.
+The most simple way is to use **Share** from **Main Menu**. For example, you can send current project by email in any format: PSP, PNG or GIF.

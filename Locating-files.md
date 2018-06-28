@@ -17,12 +17,14 @@ As file system on iOS is very different from that we used to see, you can't just
 
 The most simple way is to use **Share** from **Main Menu**. For example, you can send current project by email in any format: PSP, PNG or GIF.
 
-**Pixel Studio** supports **File Sharing**. To access Pixe Studio files from Mac PC do the following steps:
+**Pixel Studio** supports **File Sharing**. To access Pixe Studio files from **Mac PC** do the following steps:
 - unlock your device
-- connect it to Mac PC
+- connect it to **Mac PC**
 - open iTunes
 - press a small button with device icon, your device overview should open
 - select **File Sharing**
 - select **Pixel Studio**
 
-For more info about iOS File Sharing please refer to Apple [documentation](https://support.apple.com/en-us/ht201301) documentation.
+For more info about iOS **File Sharing** please refer to Apple [documentation](https://support.apple.com/en-us/ht201301).
+
+Unfortunately, I don't know if there is a way to use **File Sharing** feature on Windows PC. At least I'm not able to dransfer my files directlry from iPad to Windows 10 PC.

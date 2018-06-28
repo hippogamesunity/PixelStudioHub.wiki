@@ -1,0 +1,13 @@
+You will see **Pixel Studio** working folder when saving files and browsing files from **Gallery**.
+
+For **Android** users:
+Your working folder usially is:
+* _/storage/emulated/0/Pixel Studio/_
+* _/storage/sdcard0/Pixel Studio/_
+
+When your device is connected to PC don't forget to:
+* unlock your phone
+* enable USB File Transfer (Charging option may be selected by default)
+
+Open Explorer and select you phone's internal storage. The pat can be like this:
+* _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_

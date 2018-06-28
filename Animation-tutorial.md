@@ -13,4 +13,4 @@ It's really easy to create animation with **Pixel Studio**!
 
 After all frames are ready you can:
 * press **Play** from **Animation Panel** to play animation
-* **Save** and **Share** animation from Main Menu (select GIF format when sharing)
+* **Save** and **Share** animation from **Main Menu** (select GIF format when sharing)

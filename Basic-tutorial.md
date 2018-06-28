@@ -23,7 +23,7 @@ If you click **Expander** you will see additional tools:
 * Forward (History)
 * Main Menu
 
-Use basic tools like **Pen**, **Eraser** and** Fill** to create your first pixel art!
+Use basic tools like **Pen**, **Eraser** and **Fill** to create your first pixel art!
 
 You can move and scale the canvas with geastures. Just touch the screen with two fingers. Move them both to move the canvas. Spread your fingers for scaling. You can also move and scale the canvas with **Transform** tool (magnifier icon).
 

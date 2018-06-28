@@ -1,7 +1,7 @@
 You will see **Pixel Studio** working folder when saving files and browsing files from **Gallery**.
 
 ## Information for **Android** users:
-Your working folder usially is:
+Your working folder usually is:
 * _/storage/emulated/0/Pixel Studio/_
 * _/storage/sdcard0/Pixel Studio/_
 

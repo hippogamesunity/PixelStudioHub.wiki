@@ -16,3 +16,13 @@ Open Explorer and select you phone's internal storage. The path can be like this
 As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.
 
 The most simple way is to use **Share** from **Main Menu**. For example, you can send current project by email in any format: PSP, PNG or GIF.
+
+**Pixel Studio** supports **File Sharing**. To access Pixe Studio files from Mac PC do the following steps:
+- unlock your device
+- connect it to Mac PC
+- open iTunes
+- press a small button with device icon, your device overview should open
+- select **File Sharing**
+- select **Pixel Studio**
+
+For more info about iOS File Sharing please refer to Apple [documentation](https://support.apple.com/en-us/ht201301) documentation.

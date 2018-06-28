@@ -1,7 +1,7 @@
 It's really easy to create animation with **Pixel Studio**!
 
 1. press **Expand** button from **Toolbar**
-2. press **Animation** from expanded **Toolbar**
+2. press **Animation** button from expanded **Toolbar**
 3. **Animation Toolbar** should be opened in the top of the screen
 4. you can add new frames by pressing **Add** button from **Animation Toolbar**
 5. you can switch frames by pressing frame preview from **Animation Toolbar**

@@ -27,4 +27,4 @@ The most simple way is to use **Share** from **Main Menu**. For example, you can
 
 For more info about iOS **File Sharing** please refer to Apple [documentation](https://support.apple.com/en-us/ht201301).
 
-Unfortunately, I don't know if there is a way to use **File Sharing** feature on Windows PC. At least I'm not able to dransfer my files directlry from iPad to Windows 10 PC.
+Unfortunately, I don't know if there is a way to use **File Sharing** feature on **Windows PC**. At least I'm not able to dransfer my files directlry from iPad to Windows 10 PC.

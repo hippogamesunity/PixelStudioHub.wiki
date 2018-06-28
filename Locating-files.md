@@ -10,7 +10,7 @@ When your device is connected to PC don't forget to:
 * unlock your phone
 * enable USB File Transfer (Charging option may be selected by default)
 
-Open Explorer and select you phone's internal storage. The pat can be like this:
+Open Explorer and select you phone's internal storage. The path can be like this:
 * _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_
 
 ## Information for **iOS** users:

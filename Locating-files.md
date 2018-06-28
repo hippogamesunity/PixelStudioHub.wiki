@@ -17,7 +17,7 @@ As file system on iOS is very different from that we used to see, you can't just
 
 The most simple way is to use **Share** from **Main Menu**. For example, you can send current project via email in any format: PSP, PNG or GIF.
 
-**Pixel Studio** supports **File Sharing**. To access Pixe Studio files from **Mac PC** do the following steps:
+**Pixel Studio** supports **File Sharing**. To access **Pixe Studio** files from **Mac PC** do the following steps:
 - unlock your device
 - connect it to **Mac PC**
 - open iTunes

@@ -12,6 +12,8 @@ When your device is connected to PC don't forget to:
 Open Explorer and select you phone's internal storage. The path can be like this:
 * _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_
 
+Note that **Pixel Studio** files will remain after deleting **Pixel Studio**.
+
 ## Information for **iOS** users:
 As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.
 
@@ -28,3 +30,5 @@ The most simple way is to use **Share** from **Main Menu**. For example, you can
 For more info about iOS **File Sharing** please refer to Apple [documentation](https://support.apple.com/en-us/ht201301).
 
 Unfortunately, I don't know if there is a way to use **File Sharing** feature on **Windows PC**. At least I'm not able to transfer my files directlry from iPad to Windows 10 PC.
+
+**Important notice!** **Pixel Studio** files will be deleted after deleting **Pixel Studio** app, please keep it in mind.

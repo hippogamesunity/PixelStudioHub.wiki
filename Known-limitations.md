@@ -1,0 +1,1 @@
+Gif files are shared as static images on iOS.

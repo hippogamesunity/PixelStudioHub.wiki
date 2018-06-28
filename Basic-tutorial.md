@@ -1,6 +1,6 @@
 When you open **Pixel Studio** at the first time you wil see **Start Menu**. Here you can create a new project or open an existing project or image.
 
-After you created a new project (or opened an existing project) you will see **Main Canvas**.
+After you created a new project (or opened an existing project) you will see main canvas.
 
 In the top of the screen there is **Color Panel**. You can select color here.
 In the bottom of the screen there is **Main Toolbal**. There are basic tools such as:

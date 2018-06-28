@@ -13,5 +13,6 @@ Open Explorer and select you phone's internal storage. The path can be like this
 * _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_
 
 ## Information for **iOS** users:
-Your life will be much harder =)
+As file system on iOS is not the same like on PC, you can't just connect your device to PC and see all **Pixel Studio** files.
+
 The most simple way is to use **Share** from **Main Menu**. For example, you can send current project by email in any format: PSP, PNG or GIF.

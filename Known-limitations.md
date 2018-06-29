@@ -1,2 +1,2 @@
-* **GIF** files are shared as static images on iOS.
 * In **Pixel Studio** each **Layer** has its' own **History**. In most cases it's very useful. But when you merge or delete layers their history is erased. Such actions can't be undo. Please be careful.
+* **GIF** files are shared as static images on iOS.

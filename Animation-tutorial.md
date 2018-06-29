@@ -10,6 +10,7 @@ It's really easy to create animation with **Pixel Studio**!
 8. press **Move backward** or **Move forward** to change frame order
 9. press **Clone frame** to create a copy of selected frame
 10. press **Delete frame** to delete selected frame
+11. enable Onion Skin feature to show previous layers in transparency
 
 After all frames are ready you can:
 * press **Play** from **Animation Panel** to play animation

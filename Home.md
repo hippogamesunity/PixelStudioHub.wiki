@@ -1,4 +1,4 @@
-You can find the table of contents on the right. And maybe you looking for [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)?
+You can find a table of contents on the right. And maybe you're looking for [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)?
 
 **Pixel Studio** is a new pixel art editor for artists and game developers. Simple, fast and portable. No matter whether you are a beginner or a professional. Create amazing pixel art anywhere and anytime! There are layers support, animation and useful tools - all you need to create cool projects. Please note that **Pixel Studio** is still under development. Feel free to contact me, suggest new features and report bugs!
 

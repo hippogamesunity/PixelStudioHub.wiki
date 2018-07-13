@@ -1,6 +1,11 @@
+To draw a Line:
+1. Expand **Main Toolbar** by pressing **Expand** button
+2. Open **Functions** (F button)
+3. Select **Draw line**
+
 To draw privitimes like **Rectangle** or **Ellipse** do the following steps:
-1. expand **Main Toolbar** by pressing **Expand** button
-2. select **Selection** tool
-3. select and adjust the area where you want to place a shape
-4. open **Functions** (F button)
-5. select **Draw rectangle** or **Draw ellipse**
+1. Expand **Main Toolbar** by pressing **Expand** button
+2. Select **Selection** tool
+3. Select and adjust the area where you want to place a shape
+4. Open **Functions** (F button)
+5. Select **Draw rectangle** or **Draw ellipse**

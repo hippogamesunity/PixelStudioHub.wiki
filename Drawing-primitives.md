@@ -1,4 +1,4 @@
-To draw a Line:
+To draw a **Line**:
 1. Expand **Main Toolbar** by pressing **Expand** button
 2. Open **Functions** (F button)
 3. Select **Draw line**

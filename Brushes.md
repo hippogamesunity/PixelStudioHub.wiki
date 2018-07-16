@@ -7,6 +7,6 @@ Press **Brushes** button from **Main Toolbar** to select a brush.
 3. Restart **Pixel Studio**
 
 Creating brushes:
-- a solid white pixel will be replaced by a solid color
-- a semi-transparent white pixel will be replaced with a semi-transparent color
-- red pixel will be replaced by an empty color (used for grid patterns)
+- A solid white pixel will be replaced by a solid color
+- A semi-transparent white pixel will be replaced with a semi-transparent color
+- Red pixel will be replaced by an empty color (used for grid patterns)

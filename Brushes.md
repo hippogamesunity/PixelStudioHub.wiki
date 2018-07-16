@@ -1,4 +1,4 @@
-Press **Brushes** button from **Main Toolbar** to open brush select.
+Press **Brushes** button from **Main Toolbar** to open **Brushes**.
 **Pixel Studio** has a few build-in brushes with different size an shape.
 
 **Pixel Studio** also supports user brushes. To create a brush:

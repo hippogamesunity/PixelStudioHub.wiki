@@ -1,5 +1,5 @@
 Press **Brushes** button from **Main Toolbar** to select a brush.
-**Pixel Studio** has a few build-in brushes with a different size an shape.
+**Pixel Studio** has a few build-in brushes with different size an shape.
 
 **Pixel Studio** also supports user brushes. To create a brush:
 1. Create a brush pattern with any external editor, it should be 9x9 image (PNG)

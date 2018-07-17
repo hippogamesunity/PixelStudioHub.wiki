@@ -9,7 +9,7 @@ When your device is connected to PC, don't forget to:
 * unlock your phone
 * enable USB File Transfer (Charging option may be selected by default)
 
-Open Explorer and select you phone's internal storage. The path can be like this:
+Open Explorer and select your phone's internal storage. The path can be like this:
 * _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_
 
 Note that **Pixel Studio** files will remain after deleting **Pixel Studio**.
@@ -17,7 +17,7 @@ Note that **Pixel Studio** files will remain after deleting **Pixel Studio**.
 ## Information for **iOS** users:
 As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.
 
-The most simple way is to use **Share** from **Main Menu**. For example, you can send current project via email in any format: PSP, PNG or GIF (GIF will be send as static image, it's known limitation on iOS). Or you can save PNG and GIF to **Photos** with **Share** dialog.
+The most simple way is to use **Share** from **Main Menu**. For example, you can send the project via email in any format: PSP, PNG or GIF (GIF will be send as static image, it's known limitation on iOS). Or you can save it to **Photos** with **Share** dialog (only as PNG or GIF).
 
 **Pixel Studio** supports **File Sharing**. To access **Pixe Studio** files from **Mac PC** do the following steps:
 - unlock your device

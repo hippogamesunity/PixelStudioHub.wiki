@@ -32,3 +32,6 @@ For more info about iOS **File Sharing** please refer to Apple [documentation](h
 Unfortunately, I don't know if there is a way to use **File Sharing** feature on **Windows PC**. At least I'm not able to transfer my files directlry from iPad to Windows 10 PC.
 
 **Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
+
+## Restoring backups
+If **Backup** feature is enabled from **Setting**, Pixel Studio will save backups to 'Pixel Studio/Backup' folder. To restore any backup, simply move PSP file to working Pixel Studio folder using any file manager. Note, that Pixel Studio can't load backups from Backup folder directly, at least now.

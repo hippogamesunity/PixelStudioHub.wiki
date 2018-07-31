@@ -34,4 +34,4 @@ Unfortunately, I don't know if there is a way to use **File Sharing** feature on
 **Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
 
 ## Restoring backups
-If **Backup** feature is enabled from **Setting**, **Pixel Studio** will save backups to 'Pixel Studio/Backup' folder. To restore any backup, simply move **PSP** file to working **Pixel Studio** folder using any file manager. Note, that **Pixel Studio** can't load backups from **Backup** folder directly, at least now.
+If **Backup** feature is enabled from **Setting**, **Pixel Studio** will save backups to '_Pixel Studio/Backup_' folder. To restore any backup, simply move **PSP** file to working **Pixel Studio** folder using any file manager. Note, that **Pixel Studio** can't load backups from **Backup** folder directly, at least now.

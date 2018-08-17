@@ -4,5 +4,5 @@
 ### Remove a solid background
 - use **Fill** tool or **Roll** tool with empty color (zero transparency).
 
-### Add a image/pattern for redraw
+### Add an image/pattern for redraw
 - open **Layers** and press **Add pattern**.

@@ -8,4 +8,4 @@ Custom tool list:
 3. **Pixel Pen** tool provide you with another way of drawing pixels. More precision for some users.
 4. **Roll** tool replaces colors like **Fill** tool but for all pixels, not only neighboring pixels.
 5. **Grid** tool switches grid on/off.
-6. **Eraser Pen** tool works like **Pen** tool, but it erases filled pixels.
+6. **Eraser Pen** tool works like **Pen** tool but it erases filled pixels.

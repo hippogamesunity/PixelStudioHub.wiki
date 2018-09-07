@@ -1,4 +1,4 @@
-You can set one custom button on **Toolbar ** panel. By the way, all custom tools are requested by users =)
+You can set one custom button on **Toolbar** panel. By the way, all custom tools are requested by users =)
 
 **Custom tools** switch can be found in **Settings**. Selected custom tool will be placed on a second line of **Toolbar**.
 1. **Move canvas** tool moves a canvas with one finger. If you don't like to use gestures to move/zoom, just use **Move canvas** tool.

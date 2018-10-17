@@ -17,7 +17,7 @@ To share a palette:
 4. **Pixel Studio** will save your palette on server and return you a 4-letter code
 5. Share this code and anyone will be able to import your palette by this code
 
-To import a palette:
+To import a palette made by your friends:
 1. Open **Palettes**
 2. Press **Import** button
 3. Enter a code that you've received from another user

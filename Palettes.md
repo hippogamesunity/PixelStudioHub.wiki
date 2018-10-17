@@ -22,4 +22,10 @@ To import a palette:
 2. Press **Import** button
 3. Enter a code that you've received from another user
 
+To import PAL-file (JASC)
+1. Visit https://lospec.com/palette-list and download a palette
+2. Create user palettes folder inside Pixel Studio folder (**Pixel Studio/User Palettes**), if it doesn't exist
+3. Place PAL-file to user palettes folder
+4. Launch the app
+
 Alternatively, as all palettes are stored in **Palettes** folder inside **Pixel Studio** working folder, you can just copy/paste palette files =)

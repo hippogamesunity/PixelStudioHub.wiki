@@ -39,7 +39,6 @@ To import a palette made by your friends:
 To change/unset a color from a palette
 1. Open **Color Picker** from the **Main Toolbar**
 2. Select a color
-3. Pick a new color
-4. Set #00000000 to unset a color
+3. Pick a new color (set #00000000 to unset a color)
 
 Alternatively, as all palettes are stored in **Palettes** folder inside **Pixel Studio** working folder, you can just copy/paste palette files =)

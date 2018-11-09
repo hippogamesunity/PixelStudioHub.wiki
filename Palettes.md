@@ -23,6 +23,12 @@ To import PAL-file (JASC)
 3. Place PAL-file to user palettes folder
 4. Launch the app
 
+To save palette
+1. Open **Color Picker** from the **Main Toolbar**
+2. Press **Save** button
+3. Type palette name
+4. If your palette has even number of colors and if all of them are not semitransparent, it will be saved as **.pal** (JACS). Otherwise, it will be saved as **.palette** (JSON)
+
 To share a palette to your friends:
 1. Open **Color Picker** from the **Main Toolbar**
 2. Press **Palettes** button

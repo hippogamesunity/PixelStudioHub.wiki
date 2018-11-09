@@ -7,7 +7,7 @@ To create a new palette:
 
 To load a palette:
 1. Open **Color Picker** from the **Main Toolbar**
-2. Press **Load** button
+2. Press **Palettes** button
 3. Select a palette and press **Load** button
 
 To load a palette from **LOSPEC**

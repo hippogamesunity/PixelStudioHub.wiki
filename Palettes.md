@@ -2,7 +2,7 @@ With Pixel Studio you can create and share your own palettes.
 
 To create a new palette:
 1. Open **Color Picker** from the **Main Toolbar**
-2. Press **Palettes** button
+2. Press **New** button
 3. Select color buttons and assign colors
 
 To load a palette:

@@ -11,7 +11,7 @@ To load a palette:
 3. Select a palette and press **Load** button
 
 To load a palette from **LOSPEC**
-1. Visit **LOSPEC**and choose any palette
+1. Visit **LOSPEC** and choose any palette
 2. Open **Color Picker** from the **Main Toolbar**
 3. Press **Palettes** button
 4. Press **LOSPEC** button

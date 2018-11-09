@@ -1,16 +1,29 @@
 With Pixel Studio you can create and share your own palettes.
 
-To create a palette:
-1. Open **Color Picker** from the **Main Toolbar**
-2. Select and change colors of current color palette
-3. Press **Save Palette** button
-
 To load a palette:
 1. Open **Color Picker** from the **Main Toolbar**
-2. Press **Palettes** button
+2. Press **Load** button
 3. Select a palette and press **Load** button
 
-To share a palette:
+To create a new palette:
+1. Open **Color Picker** from the **Main Toolbar**
+2. Press **Palettes** button
+3. Select color buttons and assign colors
+
+To load a palette from **LOSPEC**
+1. Visit **LOSPEC**and choose any palette
+2. Open **Color Picker** from the **Main Toolbar**
+3. Press **Palettes** button
+4. Press **LOSPEC** button
+5. Type a palette name (the same as on **LOSPEC** wesite)
+
+To import PAL-file (JASC)
+1. Visit https://lospec.com/palette-list and download a palette
+2. Create user palette folder inside Pixel Studio working folder using any file manager (**Pixel Studio/User Palettes**), if it doesn't exist
+3. Place PAL-file to user palettes folder
+4. Launch the app
+
+To share a palette to your friends:
 1. Open **Color Picker** from the **Main Toolbar**
 2. Press **Palettes** button
 3. Select a palette and press **Share** button
@@ -21,11 +34,5 @@ To import a palette made by your friends:
 1. Open **Palettes**
 2. Press **Import** button
 3. Enter a code that you've received from another user
-
-To import PAL-file (JASC)
-1. Visit https://lospec.com/palette-list and download a palette
-2. Create user palette folder inside Pixel Studio working folder using any file manager (**Pixel Studio/User Palettes**), if it doesn't exist
-3. Place PAL-file to user palettes folder
-4. Launch the app
 
 Alternatively, as all palettes are stored in **Palettes** folder inside **Pixel Studio** working folder, you can just copy/paste palette files =)

@@ -3,5 +3,5 @@ You can receive a free BRO subscription as a reward for making something useful 
 Steps to activate a BRO:
 - open Menu/About
 - press developer avatar, the code field should be displayed
-- tell me this code and I will send you it's signature
+- tell me this code and I will send you its' signature
 - type this signature in the same code field and submit

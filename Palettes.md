@@ -10,6 +10,11 @@ To load a palette:
 2. Press **Palettes** button
 3. Select a palette and press **Load** button
 
+To change/unset a color from a palette
+1. Open **Color Picker** from the **Main Toolbar**
+2. Select a color
+3. Pick a new color (set #00000000 to unset a color)
+
 To load a palette from **LOSPEC**
 1. Visit **LOSPEC** and choose any palette
 2. Open **Color Picker** from the **Main Toolbar**
@@ -41,10 +46,5 @@ To import a palette made by your friends:
 2. Open **Palettes**
 3. Press **Import** button
 4. Enter a code that you've received from another user
-
-To change/unset a color from a palette
-1. Open **Color Picker** from the **Main Toolbar**
-2. Select a color
-3. Pick a new color (set #00000000 to unset a color)
 
 Alternatively, as all palettes are stored in **Palettes** folder inside **Pixel Studio** working folder, you can just copy/paste palette files =)

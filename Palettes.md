@@ -15,7 +15,7 @@ To load a palette from **LOSPEC**
 2. Open **Color Picker** from the **Main Toolbar**
 3. Press **Palettes** button
 4. Press **LOSPEC** button
-5. Type a palette name (the same as on **LOSPEC** wesite)
+5. Type a palette name (the same as on **LOSPEC** website)
 
 To import PAL-file (JASC)
 1. Visit https://lospec.com/palette-list and download a palette

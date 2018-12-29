@@ -1,7 +1,8 @@
 You will see **Pixel Studio** working folder when saving files and browsing files from **Gallery**.
 
 ## Information for **Android** users:
-Your working folder is DCIM/Pixel Studio.
+Your working folder is
+* _DCIM/Pixel Studio_
 
 When your device is connected to PC, don't forget to:
 * unlock your phone

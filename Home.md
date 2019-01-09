@@ -1,6 +1,7 @@
 You can find a table of contents on the right. And maybe you're looking for [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)?
 
 You can also watch our tutorial videos.
+
 In English:
 - [Pixel Studio tutorial - Basic tools](https://www.youtube.com/watch?v=cELFs2X6RGU)
 

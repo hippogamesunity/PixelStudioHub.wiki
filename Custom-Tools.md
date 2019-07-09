@@ -1,6 +1,4 @@
-You can place one custom tool on **Toolbar** panel. By the way, all custom tools are requested by users =)
-
-**Custom Tools** switch can be found in **Settings**. Selected custom tool will be placed on a second line of **Toolbar**.
+Expand 3rd toolbar row to access custom tools.
 
 Custom tool list:
 1. **Move Canvas** tool moves a canvas with one finger. If you don't like to use gestures to move/zoom, just use **Move Canvas** tool.

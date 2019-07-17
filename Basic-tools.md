@@ -1,1 +1,1 @@
-![Pen](https://user-images.githubusercontent.com/7318172/61350579-b223b980-a870-11e9-9dd4-5858a5b8234f.png)
+![Pen](https://user-images.githubusercontent.com/7318172/61350611-d54e6900-a870-11e9-9c6a-ee50c75b2671.png)

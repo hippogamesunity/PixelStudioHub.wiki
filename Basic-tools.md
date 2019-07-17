@@ -9,7 +9,7 @@
 **Pipette** picks a color from a canvas
 
 ![Eraser](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Eraser.png)
-**Eraser** makes selected pixel transparent
+**Eraser** makes a selected pixel transparent
 
 ![Fill](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Fill.png)
 **Fill** fills a closed area with selected color

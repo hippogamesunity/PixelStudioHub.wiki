@@ -1,9 +1,1 @@
-Expand 3rd toolbar row to access custom tools.
-
-Custom tool list:
-1. **Move Canvas** tool moves a canvas with one finger. If you don't like to use gestures to move/zoom, just use **Move Canvas** tool.
-2. **Quick Copy** tool can be used for quick coping layers and selection.
-3. **Pixel Pen** tool provide you with another way of drawing pixels. More precision for some users.
-4. **Roll** tool replaces colors like **Fill** tool but for all pixels, not only neighboring pixels.
-5. **Grid** tool switches grid on/off.
-6. **Eraser Pen** tool works like **Pen** tool but it erases filled pixels.
+![Pen](https://user-images.githubusercontent.com/7318172/61350478-5822f400-a870-11e9-83f4-8387aad2e241.png)

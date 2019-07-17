@@ -6,7 +6,7 @@
 **Pen** creates a single pixel with selected color
 
 ![Pipette](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Pipette.png)
-**Pipette** pick a color from a canvas
+**Pipette** picks a color from a canvas
 
 ![Eraser](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Eraser.png)
 **Eraser** makes selected pixel transparent

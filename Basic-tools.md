@@ -18,7 +18,7 @@
 **Brush** opens **Brush Settings** where you can set brush size or pick a brush pattern
 
 ![Revert](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Revert.png)
-**Revert** returns your canvas to previous state
+**Revert** returns your canvas to the previous state
 
 ![Expand](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Expand.png)
 **Expand** shows additional tools in a 2nd row

@@ -65,7 +65,7 @@
 **ReplaceColor** works like **Fill** tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
 
 ![PixelPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/PixelPen.png)
-**PixelPen** opens a menu for precision draw (like in dotpict app)
+**PixelPen** opens a menu for precision draw (like in **dotpict** app)
 
 ![TextTool](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/TextTool.png)
 **TextTool** draws a text with a selected font

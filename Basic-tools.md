@@ -3,7 +3,7 @@
 **Palette** opens **Color Picker** where you can select a color and manage palettes
 
 ![Pen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Pen.png)
-**Pen** creates a single pixel with selected color
+**Pen** creates a single pixel with a selected color
 
 ![Pipette](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Pipette.png)
 **Pipette** picks a color from a canvas
@@ -12,7 +12,7 @@
 **Eraser** makes a selected pixel transparent
 
 ![Fill](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Fill.png)
-**Fill** fills a closed area with selected color
+**Fill** fills a closed area with a selected color
 
 ![Brush](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Brush.png)
 **Brush** opens **Brush Settings** where you can set brush size or pick a brush pattern
@@ -31,7 +31,7 @@
 **Select** selects a rect for further actions (like move, rotate, delete)
 
 ![Move](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Move.png)
-**Move** moves selected area (or a whole layer)
+**Move** moves a selected area (or a whole layer)
 
 ![Layers](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Layers.png)
 **Layers** opens **Layer Toolbar** where you can manage layers

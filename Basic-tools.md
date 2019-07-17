@@ -50,7 +50,7 @@
 
 ### 3rd row
 ![Clone](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Clone.png)
-**Clone** used for quick cloning of a selected rect (if selected), a frame (if Animation Toolbar is opened) or a layer
+**Clone** used for quick cloning of a selected rect (if selected), a frame (if **Animation Toolbar** is opened) or a layer
 
 ![Line](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Line.png)
 **Line** draws a line (it's a shortcut to **Fx/Line**)

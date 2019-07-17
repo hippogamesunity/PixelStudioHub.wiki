@@ -1,2 +1,2 @@
-![Pen](https://user-images.githubusercontent.com/7318172/61350639-edbe8380-a870-11e9-9354-709c5d4e3346.png)
+![Pen](https://user-images.githubusercontent.com/7318172/61350758-4aba3980-a871-11e9-87ea-69f3cdef4fb3.png)
 Pen creates a single pixel with selected color

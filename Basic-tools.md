@@ -25,50 +25,50 @@ Expand shows additional tools in a 2nd row
 
 ### 2nd row
 ![Fx](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Fx.png)
-Fx
+Fx opens Functions menu with a lot of useful features
 
 ![SelectArea](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/SelectArea.png)
-SelectArea
+SelectArea selects a rect for further actions (like move, rotate, delete)
 
 ![Move](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Move.png)
-Move
+Move moves selected area (or a whole layer)
 
 ![Layers](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Layers.png)
-Layers
+Layers opens Layer Toolbar where you can manage layers
 
 ![Animation](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Animation.png)
-Animation
+Animation opens Animation Toolbar where you can manage animation frames
 
 ![Expand](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Expand.png)
-Expand
+Expand hows additional tools in a 3rt row
 
 ![Restore](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Restore.png)
-Restore
+Restore restores previously reverted action
 
 ![Menu](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Menu.png)
-Menu
+Menu open Menu where you can save your project and explore other features
 
 ### 3rd row
 ![Clone](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Clone.png)
-Clone
+Clone used for quick cloning of a selected rect (if selected), a frame (if Animation Toolbar is opened) or a layer
 
 ![Line](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Line.png)
-Line
+Line draws a line (it's a shortcut to Fx/Line)
 
 ![Transform](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Transform.png)
-Transform
+Transform used to move a camera with one finger
 
 ![EraserPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/EraserPen.png)
-EraserPen
+EraserPen works like Pen but will erase pixels if they are filled (use it for corrections)
 
 ![ReplaceColor](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/ReplaceColor.png)
-ReplaceColor
+ReplaceColor works like Fill tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
 
 ![PixelPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/PixelPen.png)
-PixelPen
+PixelPen opens a menu menu for precision draw (like in dotpict app)
 
 ![TextTool](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/TextTool.png)
-TextTool
+TextTool draws a text with a selected font
 
 ![Grid](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Grid.png)
-Grid
+Grid enables/disables a grid (you can set grid step and color from Settings)

@@ -59,10 +59,10 @@
 **Transform** used to move a camera with one finger
 
 ![EraserPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/EraserPen.png)
-**EraserPen** works like **Pen** but will erase pixels if they are filled (use it for corrections)
+**Eraser Pen** works like **Pen** but will erase pixels if they are filled (use it for corrections)
 
 ![ReplaceColor](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/ReplaceColor.png)
-**Color replace** works like **Fill** tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
+**Color Replace** works like **Fill** tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
 
 ![Dot Pen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/PixelPen.png)
 **PixelPen** opens a menu for precision draw (like in **dotpict** app)

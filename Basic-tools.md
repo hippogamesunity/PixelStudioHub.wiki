@@ -40,7 +40,7 @@
 **Animation** opens **Animation Toolbar** where you can manage animation frames
 
 ![Expand](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Expand.png)
-**Expand** shows additional tools in a 3rt row
+**Expand** shows additional tools in a 3rd row
 
 ![Restore](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Restore.png)
 **Restore** restores previously reverted action

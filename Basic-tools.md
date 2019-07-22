@@ -68,7 +68,7 @@
 **PixelPen** opens a menu for precision draw (like in **dotpict** app)
 
 ![Text Tool](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/TextTool.png)
-**TextTool** draws a text with a selected font
+**Text Tool** draws text with a selected font
 
 ![Grid](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Grid.png)
 **Grid** enables/disables a grid (you can set grid step and color from **Settings**)

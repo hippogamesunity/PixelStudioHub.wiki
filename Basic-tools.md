@@ -1,6 +1,6 @@
 ### 1st row
-![Palette](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Palette.png)
-**Palette** opens **Color Picker** where you can select a color and manage palettes
+![Color](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Palette.png)
+**Color** opens **Color Picker** where you can select a color and manage palettes
 
 ![Pen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Pen.png)
 **Pen** creates a single pixel with a selected color

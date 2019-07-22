@@ -55,19 +55,19 @@
 ![Line](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Line.png)
 **Line** draws a line (it's a shortcut to **Fx/Line**)
 
-![Transform](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Transform.png)
+![Move Camera](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Transform.png)
 **Transform** used to move a camera with one finger
 
 ![EraserPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/EraserPen.png)
 **EraserPen** works like **Pen** but will erase pixels if they are filled (use it for corrections)
 
 ![ReplaceColor](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/ReplaceColor.png)
-**ReplaceColor** works like **Fill** tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
+**Color replace** works like **Fill** tool but is not limited by a closed area (it will replace all pixels of a target color with a selected color)
 
-![PixelPen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/PixelPen.png)
+![Dot Pen](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/PixelPen.png)
 **PixelPen** opens a menu for precision draw (like in **dotpict** app)
 
-![TextTool](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/TextTool.png)
+![Text Tool](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/TextTool.png)
 **TextTool** draws a text with a selected font
 
 ![Grid](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/ToolIcons/Grid.png)

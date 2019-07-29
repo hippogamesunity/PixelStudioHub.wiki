@@ -13,7 +13,7 @@ To load a palette:
 To change/unset a color from a palette
 1. Open **Color Picker** from the **Main Toolbar**
 2. Select a color
-3. Pick a new color (set #00000000 to unset a color)
+3. Pick a new color (set #00000000 to unset a color) or press X icon
 
 To load a palette from **LOSPEC**
 1. Visit **LOSPEC** and choose any palette

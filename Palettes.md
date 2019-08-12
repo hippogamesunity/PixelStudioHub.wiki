@@ -1,5 +1,3 @@
-With Pixel Studio you can create and share your own palettes.
-
 To change/unset a color from the **Palette**
 1. Open **Color Picker** from the **Main Toolbar**
 2a. Select any color from the **Palette** at the top [!]

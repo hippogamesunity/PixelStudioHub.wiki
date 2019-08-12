@@ -2,4 +2,4 @@ You can use **Restore** button to restore **PRO** status. If you've purchased **
 * You can share/restore PRO on any device where you are logged in
 * You can't share PRO between different platforms (iOS/Android)
 
-Brush and object collections are consumable in-app purchases, they can't be restored.
+Brush and object collections are consumable in-app purchases, they **can't be restored**.

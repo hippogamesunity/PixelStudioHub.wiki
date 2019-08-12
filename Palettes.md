@@ -2,8 +2,8 @@ To change/unset a color from the **Palette**
 1. Open **Color Picker** from the **Main Toolbar**
 2. Select any color from the **Palette** at the top [!]
 3. If a color will not be selected, Pixel Studio will select a temp color
-3. Pick a new color (set #00000000 to unset a color) or press X icon
-4. You can also use a pipette icon to pick a color from the image
+4. Pick a new color (set #00000000 to unset a color) or press X icon
+5. You can also use a pipette icon to pick a color from the image
 
 To add a new color to the **Palette**
 1. Press any "+" button in the **Palette**

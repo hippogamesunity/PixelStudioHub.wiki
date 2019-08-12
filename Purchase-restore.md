@@ -1,0 +1,2 @@
+## Restore purchases
+You can use Restore button to restore BRO status. If you've purchased BRO on sale, then you have to wait for the next sale before attempting to restore. You can restore it on any device where you are logged in. But you can't restore brushes as they are consumable in-app purchases.

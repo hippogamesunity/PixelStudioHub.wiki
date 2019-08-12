@@ -5,3 +5,5 @@ You can use **Restore** button to restore **PRO** status. If you've purchased **
 * You can't share PRO between different platforms (iOS/Android)
 
 Brush and object collections are consumable in-app purchases, they **can't be restored** using **Restore** button.
+
+For any questions please email me to hippogamesunity@gmail.com. If you have a purchase receipt, please attach it.

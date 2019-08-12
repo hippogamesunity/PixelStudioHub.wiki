@@ -14,6 +14,7 @@ To change/unset a color from a palette
 1. Open **Color Picker** from the **Main Toolbar**
 2. Select any color from **Palette** at the top [!]
 3. Pick a new color (set #00000000 to unset a color) or press X icon
+4. You can also use a pipette icon to pick a color from the image
 
 To load a palette from **LOSPEC**
 1. Visit **LOSPEC** and choose any palette

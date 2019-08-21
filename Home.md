@@ -2,7 +2,7 @@ You can find a table of contents on the right. And maybe you're looking for:
 * [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)
 * [Basic tools](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tools)
 
-You can also watch our tutorial videos on **Youtube**.
+You can also watch our tutorial videos on **YouTube**.
 
 In English:
 - [Pixel Studio tutorial - Basic tools](https://www.youtube.com/watch?v=cELFs2X6RGU)

@@ -1,4 +1,4 @@
-You can find the table of contents on the right. And maybe you're looking for:
+You can find the table of contents on the right. Let's start from:
 * [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)
 * [Basic tools](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tools)
 

@@ -1,6 +1,6 @@
 You will see **Pixel Studio** working folder when saving files and browsing files from **Gallery**.
 
-## Information for **Android** users:
+## Information for Android users:
 Your working folder is
 * _DCIM/Pixel Studio_
 
@@ -13,7 +13,7 @@ Open Explorer and select your phone's internal storage. The path can be like thi
 
 Note that **Pixel Studio** files will remain after deleting **Pixel Studio**.
 
-## Information for **iOS** users:
+## Information for iOS users:
 As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.
 
 The most simple way is to use **Share** from **Main Menu**. For example, you can send the project via email in any format: PSP, PNG or GIF (GIF will be send as static image, it's known limitation on iOS). Or you can save it to **Photos** with **Share** dialog (only as PNG or GIF).
@@ -32,7 +32,7 @@ Unfortunately, I don't know if there is a way to use **File Sharing** feature on
 
 **Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
 
-## Information for **Windows** and **macOS** users:
+## Information for Windows and macOS users:
 Pixel Studio stores all files in **Pictures/Pixel Studio** (on both Windows and macOS). Simply use Explorer/Finder to access it!
 
 ## Restoring backups

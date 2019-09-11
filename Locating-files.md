@@ -33,7 +33,7 @@ Unfortunately, I don't know if there is a way to use **File Sharing** feature on
 **Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
 
 ## Information for Windows and macOS users:
-Pixel Studio stores all files in **Pictures/Pixel Studio** (on both Windows and macOS). Simply use Explorer/Finder to access it!
+Pixel Studio stores all files in '_Pictures/Pixel Studio_' (on both Windows and macOS). Simply use Explorer/Finder to access it!
 
 ## Restoring backups
 If **Backup** feature is enabled from **Setting**, **Pixel Studio** will save backups to '_Pixel Studio/Backup_' folder. To restore any backup, simply move **PSP** file to working **Pixel Studio** folder using any file manager. Note, that **Pixel Studio** can't load backups from **Backup** folder directly, at least now.

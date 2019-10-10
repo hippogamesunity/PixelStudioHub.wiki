@@ -5,7 +5,6 @@ In addition:
 * On iOS you should navigate to **Menu/Become PRO** and press **Restore** button.
 * You can't share PRO between different platforms (iOS/Android)
 * You can't restore PRO voucher using **Restore** button.
-
-Brush and object collections are consumable in-app purchases, they **can't be restored** using **Restore** button.
+* Brush and object collections are consumable in-app purchases, they **can't be restored** using **Restore** button.
 
 For any questions please email me to hippogamesunity@gmail.com. If you have a purchase receipt, please attach it.

@@ -1,4 +1,4 @@
-Pixel Studio will save all your purchases online and link them with your device ID hash. It will try to restore purchases on the first app launch. Online restore feature was added in version 1.44.
+**Pixel Studio** will save all your purchases online and link them with your device ID hash. It will try to restore purchases on the first app launch.
 
 In addition:
 * On Android all you purchases will be synced by Google Play automatically

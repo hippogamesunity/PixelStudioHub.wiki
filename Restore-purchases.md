@@ -1,8 +1,11 @@
-We save all your purchases online and link them with your device ID hash. Pixel Studio will try to restore purchases on the first app launch. Online restore feature was added in version 1.44.
+Pixel Studio will save all your purchases online and link them with your device ID hash. It will try to restore purchases on the first app launch. Online restore feature was added in version 1.44.
 
-You can use **Restore** button to restore **PRO** status. If you've purchased **PRO** status on sale, then you have to wait for the next sale before attempting to restore it because **PRO** and **PRO -50%** are different in-app purchases.
-* You can share/restore PRO on any device where you are logged in
+In addition:
+On Android all you purchases will be synced by Google Play automatically.
+On iOS you should navigate to **Menu/Become PRO** and press **Restore** button.
+
 * You can't share PRO between different platforms (iOS/Android)
+* You can't restore PRO voucher using **Restore** button.
 
 Brush and object collections are consumable in-app purchases, they **can't be restored** using **Restore** button.
 

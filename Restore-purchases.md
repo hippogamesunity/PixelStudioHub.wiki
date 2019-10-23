@@ -2,7 +2,7 @@
 
 In addition:
 * Before restoring purchases make sure that you are using the same Google/Apple account that was used for purchasing
-* On Android all you purchases will be synced by Google Play automatically (but you can force it by pressing **Restore** button)
+* For Android users: delete and reinstall the app from Google Play. All you purchases will be synced by Google Play automatically only on the first app launch, on any device (additionally you can try **Restore** button)
 * On iOS you should navigate to **Menu/Become PRO** and press **Restore** button
 * You can't share PRO between different platforms (iOS/Android)
 * You can't restore PRO voucher using **Restore** button

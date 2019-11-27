@@ -1,3 +1,5 @@
+Watch our video on [YouTube](https://www.youtube.com/watch?v=wrPOkhlDNBo) to learn how to manage colors in Pixel Studio.
+
 To change/unset a color from the **Palette**
 1. Open **Color Picker** from the **Main Toolbar**
 2. Select any color from the **Palette** at the top [!]

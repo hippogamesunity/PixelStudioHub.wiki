@@ -3,7 +3,7 @@ Our new **Partner Program** is designed for popular artists and bloggers. It let
 
 ### How does it work?
 1. Join our **Partner Program**
-2. Create content: a video, an article or app review
+2. Create content: make a video or create an article or app overview
 3. Place a promo-code
 4. Place **Pixel Studio** download links
 5. Earn money!

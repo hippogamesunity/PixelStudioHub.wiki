@@ -8,4 +8,5 @@ Our new **Partner Program** is designed for popular artists and bloggers. It let
 4. Place **Pixel Studio** download links
 5. Earn money!
 
+### How to join?
 Please contact us to join our **Partner Program**! Our email is hippogamesunity@gmail.com.

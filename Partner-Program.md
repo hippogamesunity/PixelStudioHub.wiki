@@ -9,4 +9,4 @@ Our new **Partner Program** is designed for popular artists and bloggers. It let
 5. Earn money!
 
 ### How to join?
-Please contact us to join our **Partner Program**! Our email is hippogamesunity@gmail.com.
+Please contact us using this email: hippogamesunity@gmail.com.

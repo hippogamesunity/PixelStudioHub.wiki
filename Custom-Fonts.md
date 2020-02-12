@@ -14,8 +14,8 @@ Here is a basic font example texture (you can save and use is as a reference):
 So here are the steps to create you first font:
 1. Create a 128x48 px texture
 2. Enable grid and choose the size 8x8 px (alternatively you can use a chess white/gray pattern)
-3. Draw a symbol in each cell (use ASCII) with a black color (you can fill a background with any colors, except black)
-4. Save your texture as "Font_Name [Font_Author].png"
+3. Draw a symbol in each cell (use ASCII) with a **black color** (you can fill a background with any colors, except black)
+4. Save your texture as "**Font_Name [Font_Author].png**"
 5. Open **Text Tool** and import your font!
 
 ## Advanced

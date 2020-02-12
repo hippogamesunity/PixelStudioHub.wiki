@@ -1,6 +1,6 @@
 ## Basic
 Refer to ASCII table:
-![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.jpg)
+![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
 
 * Basic fonts support only English alphabet (A-Za-z), digits and special chars.
 * Basic fonts contain printable ASCII characters from 32 (Space) to 127 (~) and 128 (DEL), 96 chars total.

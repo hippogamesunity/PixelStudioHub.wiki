@@ -1,4 +1,4 @@
-## Basic
+## Basic fonts
 Refer to ASCII table:
 ![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
 
@@ -18,4 +18,8 @@ So here are the steps to create you first font:
 4. Save your texture as "**Font_Name [Font_Author].png**"
 5. Open **Text Tool** and import your font!
 
-## Advanced
+## Advanced fonts
+You can create advanced fonts with any characters (hieroglyphs, for example).
+1. Create a text meta-file "**Font_Name [Font_Author].meta**" with the chars you need. Here is the [example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.meta). You can use any row lenght (not only 16 as in basic fonts), but make sure that all lines have the same length (except the last one).
+2. Create a font texture that will be mapped to your meta file.
+3. Open **Text Tool** and import your font, the meta-file will be included automatically (if exists).

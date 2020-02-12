@@ -8,6 +8,7 @@ Refer to ASCII table:
 * Each char's size is arbitrary. If we choose the size for each char as 8x8 px, thus font texture will be 128x48 px (16x6 * 8*8).
 
 Here is a basic font example:
+
 ![Example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.png)
 
 So here are the steps to create you fist font:

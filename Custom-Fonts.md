@@ -2,7 +2,6 @@
 Refer to ASCII table http://www.asciitable.com/
 
 ![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
-
 * Basic fonts support only English alphabet (A-Za-z), digits and special chars.
 * Basic fonts contain printable ASCII characters from 32 (Space) to 127 (~) and 128 (DEL), 96 chars total.
 * Basic font's texture is a 16x6 char table, this means there are 6 lines with 16 chars each.

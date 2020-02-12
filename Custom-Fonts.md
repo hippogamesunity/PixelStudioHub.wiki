@@ -12,11 +12,9 @@ Here is a basic font example texture (you can save and use is as a reference):
 ![Example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.png)
 
 So here are the steps to create you first font:
-1. Create 128x48 texture
-2. Enable grid and choose the size 8x8 px
-2b. Alternatively you can use a chess white/gray pattern
-3. Draw a symbol in each cell (use ASCII) with a black color
-3b. You can fill a background with any colors (except black)
+1. Create a 128x48 px texture
+2. Enable grid and choose the size 8x8 px (alternatively you can use a chess white/gray pattern)
+3. Draw a symbol in each cell (use ASCII) with a black color (you can fill a background with any colors, except black)
 4. Save your texture as "Font_Name [Font_Author].png"
 5. Open **Text Tool** and import your font!
 

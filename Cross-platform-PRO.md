@@ -2,7 +2,7 @@
 
 * With **Cross-platform PRO** you can sync **PRO** across different stores and platforms via **Pixel Network**. For example, you can buy **PRO** on iOS and then activate in on Android and Windows. You'll need a **Pixel Network** account to sync **PRO**. Just sign-in to **Pixel Network** on any device to activate your purchase. **Cross-platform PRO** was implemented in the Update 2.55.
 
-What if I already own **Single-platform PRO** and I need **Cross-platform PRO**?
+What if I already own **Single-platform PRO** and I need **Cross-platform PRO**? It's possible to make a refund till **June 1, 2020** when upgrading.
 
 * For **Google Play** users. Purchase **Cross-platform PRO** and email me at **hippogamesunity@gmail.com** for refunding **Single-platform PRO**. Don't forget to attach both recipes. Google Play developers can manage refunds by themself.
 

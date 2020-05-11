@@ -1,7 +1,7 @@
 **Pixel Studio** update 2.55 introduces 2 regular purchases:
-* With **Single-platform PRO** you can activate **PRO** on unlimited devices running on the same platform. For example, if you buy **Single-platform PRO** for iOS, you can activate it on your iPhone and iPad, but not on Android device. The App Store, Google Play, Steam and other stores will sync all of your purchases to your devices that are signed-in with your store account.
+* With **Single-platform PRO** you can activate **PRO** on unlimited devices running but on the **same** platform. For example, if you buy **Single-platform PRO** for iOS, you can activate it on your iPhone and iPad, but not on Android device. The App Store, Google Play, Steam and other stores will sync all of your purchases to your devices that are signed-in with your store account.
 
-* With **Cross-platform PRO** you can sync **PRO** across different stores and platforms via **Pixel Network**. For example, you can buy **PRO** on iOS and then activate in on Android and Windows. You'll need a **Pixel Network** account to sync **PRO**. Just sign-in to **Pixel Network** on any device to activate your purchase.
+* With **Cross-platform PRO** you can sync **PRO** across different stores and platforms via **Pixel Network**. For example, you can buy **PRO** on iOS and then activate it on Android and Windows. You'll need a **Pixel Network** account to sync **PRO**. Just sign-in to **Pixel Network** on any device to activate your purchase.
 
 FAQ
 

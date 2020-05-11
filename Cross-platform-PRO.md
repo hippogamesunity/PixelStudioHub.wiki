@@ -5,10 +5,10 @@
 
 FAQ
 
-1) What if I already own **Single-platform PRO** and I need **Cross-platform PRO**? It's possible to make a refund till **June 1, 2020** when upgrading.
+What if I already own **Single-platform PRO** and I need **Cross-platform PRO**? It's possible to make a refund till **June 1, 2020** when upgrading.
 
 * For **Google Play** users. Purchase **Cross-platform PRO** and email me at **hippogamesunity@gmail.com** for refunding **Single-platform PRO**. Don't forget to attach both recipes. Google Play developers can manage refunds by themself.
 
 * For **App Store/Steam/Microsoft Store** users. Purchase **Cross-platform PRO** and contact store support for refunding **Single-platform PRO**. Don't forget to attach both recipes. Alternatively, email me at **hippogamesunity@gmail.com**, I can gift you a single-platform voucher for the second device (don't forget to attach a purchase receipt).
 
-2) Why did you introduce **Cross-platform PRO** instead of making a regular **PRO** cross-platform? There are a few reasons. At first, it's impossible to sync purchases between different stores. Like if you buy something on Google Play and restore it on the App Store. So I had to implement additional server logic with receipt validation, thus now you can sync PRO status via your **Pixel Network** account and use it on any devices signed-in to **Pixel Network**. The second reason, of course, is finances, so I decided to make **Cross-platform PRO** a little bit expensive, but at the same time users no longer need to purchase **PRO** twice on different stores. Thanks for understanding.
+Why did you introduce **Cross-platform PRO** instead of making a regular **PRO** cross-platform? There are a few reasons. At first, it's impossible to sync purchases between different stores. Like if you buy something on Google Play and restore it on the App Store. So I had to implement additional server logic with receipt validation, thus now you can sync PRO status via your **Pixel Network** account and use it on any devices signed-in to **Pixel Network**. The second reason, of course, is finances, so I decided to make **Cross-platform PRO** a little bit expensive, but at the same time users no longer need to purchase **PRO** twice on different stores. Thanks for understanding.

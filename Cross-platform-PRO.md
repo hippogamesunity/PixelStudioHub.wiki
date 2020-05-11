@@ -4,6 +4,6 @@
 
 What if I already own **Single-platform PRO** and I need **Cross-platform PRO**?
 
-* For **Google Play** users. Purchase **Cross-platform PRO** and email me at **hippogamesunity@gmail.com** for refunding **Single-platform PRO**. Don't forget to attach both recipes. Google Play developers can manage refunds by themselfs.
+* For **Google Play** users. Purchase **Cross-platform PRO** and email me at **hippogamesunity@gmail.com** for refunding **Single-platform PRO**. Don't forget to attach both recipes. Google Play developers can manage refunds by themself.
 
 * For **the App Store/Steam/Microsoft Store** users. Purchase **Cross-platform PRO** and contact store support for refunding **Single-platform PRO**. Don't forget to attach both recipes. Alternatively, email me at **hippogamesunity@gmail.com**, I can gift you a single-platform voucher for the second device (don't forget to attach a purchase receipt).

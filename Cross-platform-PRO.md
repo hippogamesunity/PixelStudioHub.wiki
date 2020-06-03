@@ -5,7 +5,7 @@
 
 FAQ
 
-What if I already own **Single-platform PRO** and I need **Cross-platform PRO**? It's possible to make a refund till **June 1, 2020** when upgrading.
+What if I already own **Single-platform PRO** and I need **Cross-platform PRO**? It's possible to make a refund till **July 1, 2020** when upgrading.
 
 * For **Google Play** users. Purchase **Cross-platform PRO** and email me at **hippogamesunity@gmail.com** for refunding **Single-platform PRO**. Don't forget to attach both recipes. Google Play developers can manage refunds by themself.
 

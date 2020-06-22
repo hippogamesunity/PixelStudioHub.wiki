@@ -5,4 +5,4 @@
 * **JPG** (the most popular image format, with quality loss)
 * **GIF** (animated image format, supports max 256 different indexed colors)
 * **BMP** (Bitmap Picture, loseless, uncompressed, large size)
-* **ASE** (used by Aseprite)
+* **ASE** (used by Aseprite, only for opening)

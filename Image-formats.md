@@ -7,4 +7,4 @@
 * **BMP** (Bitmap Picture, loseless, uncompressed, large size)
 * **ASE** (used by Aseprite, only for reading)
 
-Aseprite font made by David Capello is used under [Creative Commons Attribution 4.0 International License](https://github.com/aseprite/aseprite/blob/master/data/fonts/LICENSE.txt)
+_Aseprite font made by David Capello is used under [Creative Commons Attribution 4.0 International License](https://github.com/aseprite/aseprite/blob/master/data/fonts/LICENSE.txt)_

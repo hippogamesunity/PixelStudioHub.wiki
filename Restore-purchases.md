@@ -1,6 +1,7 @@
 **Pixel Studio** will save all your purchases online and link them with your device ID hash. It will try to restore purchases on the first app launch.
 
 In addition:
+* If your purchase was saved to Pixel Network, just sign-in to Pixel Network again to restore PRO
 * Before restoring purchases make sure that you are using the same Google/Apple account that was used for purchasing
 * For Android users: delete and reinstall the app from Google Play. All you purchases will be synced by Google Play automatically only on the first app launch, on any device (additionally you can try **Restore** button)
 * On iOS you should navigate to **Menu/Become PRO** and press **Restore** button

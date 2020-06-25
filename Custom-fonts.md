@@ -1,6 +1,6 @@
 ## Basic fonts
-* Basic fonts contain printable ASCII characters **from 32** (Space) **to 127** (~) and 128 (DEL), 96 chars total.
-* Basic fonts support only English alphabet (A-Za-z), digits and special chars.
+* Basic fonts contain printable **ASCII** characters **from 32** (Space) **to 127** (~) and 128 (DEL), 96 chars total.
+* Basic fonts support only **English** alphabet (A-Za-z), digits and special chars.
 * Basic font's texture is a **16x6** char table, this means there are 6 lines with 16 chars each.
 * Each char's size is arbitrary. If we choose the size for each char as 8x8 px, thus the font texture will be 128x48 px (16x6 * 8x8).
 

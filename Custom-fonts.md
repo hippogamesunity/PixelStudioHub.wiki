@@ -5,7 +5,7 @@
 * Each char's size is arbitrary. If we choose the size for each char as 8x8 px, thus the font texture will be 128x48 px (16x6 * 8x8).
 
 So here are the steps to create your first font:
-1. Create a new project where each symbol will be in separate frame, choose project size that will fit your font (for example, 8x8)
+1. Create a new project where each symbol will be in separate frame, choose the project size that will fit your font (for example, 8x8)
 2. Draw all symbols from the [CHAR TABLE](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing) **in separate frames** (96 frames total, order is important)
 3. Save the project as a PNG **sprite sheet**, specify **Columns=16** and **Spacing=0**, name it as **Font_Name [Font_Author]**
 4. Open **Text Tool** and import your font from the sprite sheet!

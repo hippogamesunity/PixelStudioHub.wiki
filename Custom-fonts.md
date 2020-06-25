@@ -10,7 +10,7 @@ So here are the steps to create you first font:
 3. Save the project as a PNG **sprite sheet**, specify **Columns=16** and **Spacing=0**, name it as **Font_Name [Font_Author]**
 4. Open **Text Tool** and import your font from the sprite sheet!
 
-You sprite sheet should look like this:
+Your sprite sheet should look like this:
 
 ![Screenshot](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Screenshot.png)
 

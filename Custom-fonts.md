@@ -4,6 +4,8 @@
 * Basic font's texture is a **16x6** char table, this means there are 6 lines with 16 chars each.
 * Each char's size is arbitrary. If we choose the size for each char as 8x8 px, thus the font texture will be 128x48 px (16x6 * 8x8).
 
+![Screenshot](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Screenshot.png)
+
 Here is a basic font example texture (you can save and use is as a reference):
 
 ![Example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.png)

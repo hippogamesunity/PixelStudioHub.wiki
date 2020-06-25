@@ -11,9 +11,11 @@ So here are the steps to create you first font:
 4. Open **Text Tool** and import your font from the sprite sheet!
 
 You sprite sheet should look like this:
+
 ![Screenshot](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Screenshot.png)
 
 Here is a basic font example texture (you can save and use is as a reference):
+
 ![Example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.png)
 
 ## Advanced fonts

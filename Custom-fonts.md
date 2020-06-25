@@ -12,7 +12,7 @@ Refer to ASCII table:
 ![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
 
 So here are the steps to create you first font:
-1. Create a 128x48 px texture (if we assume that each cell will be 8x8) we always need a table with 16 columns and 6 rows)
+1. Create a 128x48 px texture (if we assume that each cell will be 8x8)
 2. Enable grid and choose the size 8x8 px (alternatively you can use a chess white/gray pattern)
 3. Draw a symbol in each cell (use ASCII) with a **black color** (you can fill a background with any colors, except black)
 4. Save your texture as "**Font_Name [Font_Author].png**"

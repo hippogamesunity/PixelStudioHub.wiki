@@ -1,7 +1,4 @@
 ## Basic fonts
-Refer to ASCII table:
-![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
-
 * Basic fonts support only English alphabet (A-Za-z), digits and special chars.
 * Basic fonts contain printable ASCII characters from 32 (Space) to 127 (~) and 128 (DEL), 96 chars total.
 * Basic font's texture is a 16x6 char table, this means there are 6 lines with 16 chars each.
@@ -10,6 +7,9 @@ Refer to ASCII table:
 Here is a basic font example texture (you can save and use is as a reference):
 
 ![Example](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/Example%20Font%20%5BPixel%20Studio%5D.png)
+
+Refer to ASCII table:
+![ASCII Table](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Images/ASCII.png)
 
 So here are the steps to create you first font:
 1. Create a 128x48 px texture

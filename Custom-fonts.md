@@ -6,7 +6,7 @@
 
 So here are the steps to create you first font:
 1. Create a new project where each symbol will be in separate frame, choose project size that will fit your font (for example, 8x8)
-2. Draw all symbols from the table below **in separate frames** (order is important)
+2. Draw all symbols from the [table](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing) **in separate frames** (96 frames total, order is important)
 3. Save the project as a PNG **sprite sheet** with the name **Font_Name [Font_Author]**, specify **Columns=16** and **Spacing=0**
 4. Open **Text Tool** and import your font from the sprite sheet!
 

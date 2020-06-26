@@ -9,6 +9,8 @@ How to create a **basic font**:
 3. Save the project as PSP, name it as **Font_Name [Font_Author]**
 4. Open **Text Tool** and import your font!
 
+Here is the [example](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/master/Images/Example%20Font%20%5BPixel%20Studio%5D.psp).
+
 ## Custom fonts
 You can create custom fonts with any symbols (hieroglyphs, for example).
 1. Create a new project with Default template

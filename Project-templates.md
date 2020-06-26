@@ -1,2 +1,2 @@
 * **Default** template is an empty project.
-* **Basic font** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as the symbols it corresponds. After drawing all symbols you should export the proejct to 16x6 sprite sheet and then import it from **Fonts** window.
+* **Basic font** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as the symbols it corresponds. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.

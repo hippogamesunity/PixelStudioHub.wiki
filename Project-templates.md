@@ -1,2 +1,2 @@
 * **Default** template is an empty project
-* **Font** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each name is named as to the character is corresponds.
+* **Font** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as to the character is corresponds.

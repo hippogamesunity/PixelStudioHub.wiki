@@ -9,7 +9,7 @@ How to create a **basic font**:
 3. Save the project as PSP, name it as **Font_Name [Font_Author]**
 4. Open **Text Tool** and import your font!
 
-## Custom fonts
+## Localized fonts
 You can create custom fonts with any symbols (hieroglyphs, for example).
 1. Create a new project with Default template
 2. Create frames for each symbol (1 symbols = 1 frame)

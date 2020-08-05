@@ -11,4 +11,4 @@ On iOS you can sign in with Game Center account. **Pixel Network** will use your
 ### How can I restore my login and password?
 - press **Reset password** from **Sign in** window, then use your login or email.
 ### How can sign in on other platforms if I use **Play Games/Game Center** account?
-- sign in to **Pixel Network** on Android/iOS device, then open 'Options/Update info', you'll find your login there. Then press **Options/Change password**. After changing password you can sign in with your login and password on any platform (Android, iOS, PC, Mac).
+- sign in to **Pixel Network** on Android/iOS device, then open **Options/Update info**, you'll find your login there. Then press **Options/Change password**. After changing password you can sign in with your login and password on any platform (Android, iOS, PC, Mac).

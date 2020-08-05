@@ -10,7 +10,7 @@ You can sign in with Game Center account. **Pixel Network** will use your **Play
 ### For other users
 You can create a new account and sign in using your login and password.
 
-# FAQ
+## FAQ
 ### How can I restore my login and password?
 - press **Reset password** from **Sign in** window, then use your login or email.
 ### How can sign in on other platforms if I use **Play Games/Game Center** account?

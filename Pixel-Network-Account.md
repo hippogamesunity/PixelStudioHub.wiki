@@ -7,7 +7,7 @@ If you already have Pixel Network account, you should sign in using your login a
 For iOS users:
 On iOS you can sign in with Game Center account. **Pixel Network** will use your **Play Games** ID and Name (but it can't access your Email). **Pixel Network** will create a fake email for your account, you can change it from 'Options/Update info'.
 
-FAQ
+# FAQ
 ### How can I restore my login and password?
 - press 'Reset password' from sign in window, then use your login or email.
 ### How can sign in on other platforms if I use **Play Games/Game Center** account?

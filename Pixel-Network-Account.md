@@ -2,7 +2,7 @@ You should create an account to use all features of **Pixel Network**.
 
 ### For Android and iOS users
 You can sign in with your **Play Games**,  **Apple** or **Steam** account. **Pixel Network** will use your ID, email and name.
-If you already have **Pixel Network** account, you should sign in using your login and password, then open **Options/Update info** and link your **Play Games** or **Apple** account (after this, you'll be able to sign in with **Play Games** or **Apple**).
+If you already have **Pixel Network** account, you should sign in using your login and password, then open **Options/Update info** and link your **Play Games**,  **Apple** or **Steam** account (after this, you'll be able to sign in with **Play Games** or **Apple**).
 
 ### For other users
 You can create a new account and sign in using your login and password.

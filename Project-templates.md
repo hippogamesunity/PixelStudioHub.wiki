@@ -4,7 +4,7 @@
 _Applicability: use this template in most cases._
 
 ### Frames in layer
-**"Frames in layer"** is a layer-driven template: a **Project** is a set of **Layers**, each **Layer** is a set of **Animation Clips**, each **Animation Clip** is a set of **Frames**. Thus, when you rename, merge or delete a layers, this affects all **Frames** of all **Animation Clips**. This template is less flexible than **Layers in frame**.
+**"Frames in layer"** is a layer-driven template: a **Project** is a set of **Layers**, each **Layer** is a set of **Animation Clips**, each **Animation Clip** is a set of **Frames**. Thus, when you rename, merge or delete layers, this affects all **Frames** of all **Animation Clips**. This template is less flexible than **Layers in frame**.
 
 _Applicability: use this template if you're focused on animations with constant number of layers._
 

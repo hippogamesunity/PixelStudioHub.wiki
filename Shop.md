@@ -1,3 +1,6 @@
+### FREE
+You can use Pixel Studio FREE for commercial purposes. All your arts belong to you. No watermarks.
+
 ### PRO
 With **Single-platform PRO** you can activate PRO on unlimited devices running on the same platform. For example, if you buy Single-platform PRO for iOS, you can activate it on your iPhone and iPad, but not on PC, Mac or Android device. The App Store, Google Play, Steam and other stores will sync all of your purchases to your devices that are signed-in with your store account (only after new app installation). Can be linked with your **Pixel Network** account and restored via **Pixel Network**.
 

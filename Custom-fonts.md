@@ -17,3 +17,6 @@ You can create custom fonts with any symbols (hieroglyphs, for example).
 4. Name layers as corresponding symbols (use Layer/Rename)
 5. Save the project as PSP, name it as **Font_Name [Font_Author]**
 6. Open **Text Tool** and import your font!
+
+## Special symbols
+Pixel Studio supports **UTF-16** symbols starting from 3.50 version. If required symbol is not supported/displayed by the input field, you can use HEX values to name layers that correspond to the symbol. For example, you can enter ߷ ('NKO SYMBOL GBAKURUNEN') with 3 supported  ways: **0x07F7**, **U+07F7** or **\u07F7**.

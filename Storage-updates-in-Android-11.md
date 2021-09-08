@@ -4,3 +4,5 @@ Refer to [Storage updates in Android 11](https://developer.android.com/about/ver
 * Starting in Android 11, apps cannot create their own app-specific directory on external storage.
 
 **Pixel Studio** for Android uses `DCIM/Pixel Studio` as a working folder, which is now considered as an app-specific directory on external storage and is not allowed anymore. Thus, we have to migrate to the directory that the system provides for the app. Starting from version 3.51, Pixel Studio will ask you to confirm the app folder migration from `DCIM/Pixel Studio` to the app specific directory. You can see the full path when opening the app storage from the main menu.
+
+What if you'll ignore migration? With upcoming Android updates Pixel Studio may lose access to `DCIM/Pixel Studio` directory. The app will switch to the internal (persistent) directory in this case. Anyway, you'll be able to find and move your project using any file manager app.

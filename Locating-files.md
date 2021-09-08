@@ -11,7 +11,7 @@ When your device is connected to PC, don't forget to:
 Open Explorer and select your phone's internal storage. The path can be like this:
 * _This PC\ZUK Z2131\Internal shared storage\Pixel Studio_
 
-Note that **Pixel Studio** files will remain after deleting **Pixel Studio**.
+Note that **Pixel Studio** files will be deleted when uninstalling the app.
 
 ## Information for iOS users:
 As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.

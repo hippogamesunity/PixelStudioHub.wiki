@@ -1,4 +1,4 @@
-Refer to [Storage updates in Android 11](https://developer.android.com/about/versions/11/privacy/storage) for more info.
+Refer to [Storage updates in Android 11](https://developer.android.com/about/versions/11/privacy/storage) for more info. Here are some important changes that will affect Pixel Studio users:
 * Android 11 (API level 30) further enhances the platform, giving better protection to app and user data on external storage.
 * Starting in Android 11, apps that use the scoped storage model can access only their own app-specific cache files.
 * Starting in Android 11, apps cannot create their own app-specific directory on external storage.

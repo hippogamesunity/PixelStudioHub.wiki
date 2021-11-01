@@ -1,7 +1,7 @@
 ### Pixel Network DMCA Policy
 Pixel Network respects the intellectual property rights of others and expects its users to do the same. In accordance with the Digital Millennium Copyright Act of 1998, the text of which may be found on the U.S. Copyright Office website at http://www.copyright.gov/legislation/dmca.pdf, Pixel Network respond expeditiously to claims of copyright infringement committed using Pixel Network if such claims are reported to Pixel Network’s Designated Copyright Agent identified in the sample notice below.
 
-If you are a copyright owner, authorized to act on behalf of one, or authorized to act under any exclusive right under copyright, please report alleged copyright infringements taking place on Pixel Network by completing the following DMCA Notice of Alleged Infringement and delivering it to Pixel Network’s Designated Copyright Agent using the following email: hippogamesunit@gmail.com. Upon receipt of Notice as described below, Pixel Network will take whatever action, in its sole discretion, it deems appropriate, including removal of the challenged content from Pixel Network and terminating the user account.
+If you are a copyright owner, authorized to act on behalf of one, or authorized to act under any exclusive right under copyright, please report alleged copyright infringements taking place on Pixel Network by completing the following DMCA Notice of Alleged Infringement and delivering it to Pixel Network’s Designated Copyright Agent. Upon receipt of Notice as described below, Pixel Network will take whatever action, in its sole discretion, it deems appropriate, including removal of the challenged content from Pixel Network and terminating the user account.
 
 ### DMCA Notice of Alleged Infringement (“Notice”)
 1. Identify the copyrighted work that you claim has been infringed, or - if multiple copyrighted works are covered by this Notice - you may provide a representative list of the copyrighted works that you claim have been infringed.
@@ -16,3 +16,5 @@ If you are a copyright owner, authorized to act on behalf of one, or authorized 
 > “I hereby state that the information in this Notice is accurate and, under penalty of perjury, that I am the owner, or authorized to act on behalf of, the owner, of the copyright or of an exclusive right under the copyright that is allegedly infringed.”
 
 5. Provide your full legal name and your electronic or physical signature, if applicable.
+
+Deliver this Notice, with all items completed, to Pixel Network’s Designated Copyright Agent by email hippogamesunit@gmail.com

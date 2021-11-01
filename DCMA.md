@@ -15,4 +15,4 @@ If you are a copyright owner, authorized to act on behalf of one, or authorized 
 
 > “I hereby state that the information in this Notice is accurate and, under penalty of perjury, that I am the owner, or authorized to act on behalf of, the owner, of the copyright or of an exclusive right under the copyright that is allegedly infringed.”
 
-5. Provide your full legal name and your electronic or physical signature.
+5. Provide your full legal name and your electronic or physical signature, if applicable.

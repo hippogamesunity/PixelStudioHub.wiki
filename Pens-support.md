@@ -1,4 +1,4 @@
-There are 2 types of pens:
+There are 2 common types of pens:
 * **Capacitive pens** work the same way like your fingers when you touch the scree. Pressure and palm rejections options are unavailable for capacitive pens.
 * **Active pens** are high sensitive electronic devices like Apple Pencil, Samsung S-Pen, HUAWEI M-Pencil, Xiaomi Smart Pen and some Wacom products. They support pressure, palm rejection and may have additional buttons and unique features (like double tap for Apple Pencil).
 

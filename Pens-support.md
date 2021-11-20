@@ -5,5 +5,5 @@ There are 2 common types of pens:
 Pixel Studio supports both types of pens. If you're using an active pen, you can open `Settins/Pen Settings` to setup it. No additional setup for capacitive pens is required.
 
 Notes:
-Pixel Studio doesn't support double tap for Apple Pencil ([bug on Unity side](https://issuetracker.unity3d.com/issues/ios-unity-doesnt-support-apple-pencil-2nd-gen-double-tap-feature))
-Pixel Studio has limited support for pens in Microsoft Windows. To use pen, please disable `Windows Ink` or switch your pen to `Mouse Mode` ([bug on Unity side](https://fogbugz.unity3d.com/default.asp?1381551_u040aucdrarvm9bu). 
+* Pixel Studio doesn't support double tap for Apple Pencil ([bug on Unity side](https://issuetracker.unity3d.com/issues/ios-unity-doesnt-support-apple-pencil-2nd-gen-double-tap-feature))
+* Pixel Studio has limited support for pens in Microsoft Windows. To use pen, please disable `Windows Ink` or switch your pen to `Mouse Mode` ([bug on Unity side](https://fogbugz.unity3d.com/default.asp?1381551_u040aucdrarvm9bu). 

@@ -8,6 +8,8 @@ Notes:
 * Pixel Studio doesn't support double tap for Apple Pencil ([bug on Unity side](https://issuetracker.unity3d.com/issues/ios-unity-doesnt-support-apple-pencil-2nd-gen-double-tap-feature))
 * Pixel Studio has limited support for pens in Microsoft Windows. To use a pen, install drivers and then disable `Windows Ink` option. Alternatively, you can switch your pen to `Mouse Mode`. Pressure and palm rejection options are unavailable ([bug on Unity side](https://fogbugz.unity3d.com/default.asp?1381551_u040aucdrarvm9bu)).
 
-Tested pens on Windows:
-* Wacom
-* XP-PEN
+Tested pens:
+* Samsung S-Pen (Android)
+* Apple Pencil 1/2 (iOS)
+* Wacom (Windows, `Windows Ink` disabled)
+* XP-PEN (Windows, `Windows Ink` disabled)

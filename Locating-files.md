@@ -15,9 +15,11 @@ Note that **Pixel Studio** files will be deleted when uninstalling the app.
 Please refer to [Storage updates in Android 11](https://github.com/hippogamesunity/PixelStudioHub/wiki/Storage-updates-in-Android-11) for more info.
 
 ## Information for iOS users:
-As file system on iOS is very different from that we used to see, you can't just connect your device to PC and see all **Pixel Studio** files.
+You'll find **Pixel Studio** folder located in the root directory, just use **Files** app.
 
-The most simple way is to use **Share** from **Main Menu**. For example, you can send a project via email in any format: PSP, PNG or GIF (GIF will be send as a static image, it's a known limitation on iOS). Or you can save it to **Photos** with **Share** dialog (only as PNG or GIF).
+**Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
+
+You can also use **Share** option from **Main Menu**. For example, you can send a project via email in any format: PSP, PNG or GIF (GIF will be send as a static image, it's a known limitation on iOS). Or you can save it to **Photos** with **Share** dialog (only as PNG or GIF).
 
 **Pixel Studio** supports **File Sharing**. To access **Pixe Studio** files from **Mac** do the following steps:
 - unlock your device
@@ -30,8 +32,6 @@ The most simple way is to use **Share** from **Main Menu**. For example, you can
 For more info about iOS **File Sharing** please refer to Apple [documentation](https://support.apple.com/en-us/ht201301).
 
 Unfortunately, I don't know if there is a way to use **File Sharing** feature on **Windows PC**. At least I'm not able to transfer my files directlry from iPad to Windows 10.
-
-**Important notice!** **Pixel Studio** files shall be deleted after deleting **Pixel Studio** app, please keep it in mind.
 
 ## Information for Windows and macOS users:
 Pixel Studio stores all files in '_Pictures/Pixel Studio_' (on both Windows and macOS). Simply use Explorer/Finder to access it!

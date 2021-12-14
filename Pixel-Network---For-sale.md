@@ -6,4 +6,4 @@ Tip for buyers:
 - Check author's social page and make sure it's verified
 - Use Google image search and make sure that the image wasn't stolen
 - Discuss licensing questions
-- Create a PayPal invoice, thus you'll be able to appeal and get your money back in case of any issues
+- Ask for PayPal invoice, thus you'll be able to appeal and get your money back in case of any issues

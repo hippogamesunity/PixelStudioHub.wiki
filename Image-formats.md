@@ -18,9 +18,9 @@
 **Pixel Studio** supports the following image formats:
 * **PSP** (Pixel Studio Project, a basic app format)
 * **PSX** (compressed PSP, smaller size, slower saving)
-* **PNG** (the most popular LOSSLESS image format, supports transparency)
+* **PNG** (the most popular LOSSLESS image format, supports alpha-channel/semitransparency)
 * **JPG** (the most popular LOSSY image format)
-* **BMP** (Bitmap Picture, LOSSLESS , uncompressed, large size)
+* **BMP** (Bitmap Picture, LOSSLESS, uncompressed, large size)
 * **GIF** (animated image format, supports max 256 different indexed colors, doesn't support audio)
 * **GIF** (video format with H.264 encoding, supports audio)
 * **TGA** (LOSSLESS compression, works acceptably well for simpler images, such as icons, cartoons and line drawings)

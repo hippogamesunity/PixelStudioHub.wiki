@@ -22,7 +22,7 @@
 * **JPG** (the most popular LOSSY image format)
 * **BMP** (Bitmap Picture, LOSSLESS, uncompressed, large size)
 * **GIF** (animated image format, supports max 256 different indexed colors, doesn't support audio)
-* **GIF** (video format with H.264 encoding, supports audio)
+* **MP4** (video format with H.264 encoding, supports audio)
 * **TGA** (LOSSLESS compression, works acceptably well for simpler images, such as icons, cartoons and line drawings)
 * **EXR** (a high-dynamic range, multi-channel raster file format created by ILM)
 * **ASE** (used by Aseprite, only for reading)

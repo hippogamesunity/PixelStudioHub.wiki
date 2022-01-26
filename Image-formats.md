@@ -30,6 +30,7 @@
 * **GIF** (animated image format, supports max 256 different indexed colors, doesn't support audio)
 * **MP4** (video format with H.264 encoding, supports audio)
 * **TGA** (LOSSLESS compression, works acceptably well for simpler images, such as icons, cartoons and line drawings)
+* **PSD** (user by Adobe Photoshop, LOSSLESS compression, layers supported, no animation, no layer effects)
 * **EXR** (a high-dynamic range, multi-channel raster file format created by ILM)
 * **ASE** (used by Aseprite, only for reading)
 

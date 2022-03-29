@@ -9,5 +9,8 @@ With **Cross-platform PRO** you can sync PRO across different stores and platfor
 ### NO ADS (durable purchase)
 **Disable ads** on the current device (the **Info-Slider** in the main menu won't be hidden). Can be restored on the same platform after new app installation. Can't be linked with your **Pixel Network** account.
 
+### PROMOTION IN TRENDS (cunsumable purchase)
+This option will mark your upload with the **promo** label and allows it to stay in the **Trends** section for 4 days. This also doubles max image size and dimensions for your upload.
+
 ### FREE
 You can use Pixel Studio FREE for commercial purposes. All your arts belong to you. No watermarks.

@@ -1,9 +1,9 @@
 Download **Pixel Studio** for free:
 * [App Store](https://apps.apple.com/app/id1404203859)
-* [Mac App Store](https://apps.apple.com/app/id1477015249)
 * [Google Play](https://play.google.com/store/apps/details?id=com.PixelStudio)
 * [Steam](https://store.steampowered.com/app/1204050)
 * [Microsoft Store](https://www.microsoft.com/en-us/p/pixel-studio/9p7xs7vh1r3j)
+* [Mac App Store](https://apps.apple.com/app/id1477015249)
 
 You can find the table of contents on the right. Let's start from:
 * [Basic tutorial](https://github.com/hippogamesunity/PixelStudioHub/wiki/Basic-tutorial)

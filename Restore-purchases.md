@@ -3,7 +3,7 @@
 In addition:
 * If your purchase was saved to **Pixel Network**, just sign-in to **Pixel Network** again to restore **PRO**
 * Before restoring purchases, make sure that you are using the same Google/Apple account that was used for purchasing
-* For Android users: delete and reinstall the app from Google Play. All your purchases will be synced by Google Play automatically only on the first app launch, on any device
+* For Android users: backup your files, delete and reinstall the app from Google Play. All your purchases will be synced by Google Play automatically only on the first app launch, on any device
 * On iOS you should navigate to **Menu/Become PRO** and press **Restore** button
 * You can't share regular PRO between different platforms (iOS/Android), refer to [PRO CROSS](https://github.com/hippogamesunity/PixelStudioHub/wiki/Cross-platform-PRO)
 * You can't restore PRO vouchers using **Restore** button

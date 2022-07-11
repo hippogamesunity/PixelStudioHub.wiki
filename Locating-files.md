@@ -2,7 +2,7 @@ For most platforms, the operaing system (OS) creates a sandboxed (isolated) path
 
 ## Information for Android users:
 Your working folder is
-* _/storage/emulated/0/Android/data/com.PixelStudio/files_ or _DCIM/Pixel Studio_ (obsolete)
+* _/storage/emulated/0/Android/data/com.PixelStudio/files_ (usually you can't access it from a device directly)
 
 When your device is connected to PC, don't forget to:
 * unlock your phone

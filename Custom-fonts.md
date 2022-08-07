@@ -15,7 +15,7 @@ You can create custom fonts with any symbols (hieroglyphs, for example).
 2. Create frames for each symbol (1 symbols = 1 frame)
 3. Draw symbols (each frame should contain the only layer with a symbol)
 4. Name layers as corresponding symbols (use Layer/Rename)
-5. Save the project as PSP, name it as **Font_Name [Font_Author]**
+5. Save the project as PSP, name it as **Font_Name [Author_Name]**
 6. Open **Text Tool** and import your font!
 
 ## Special symbols

@@ -1,5 +1,5 @@
 ## Basic fonts
-* Basic fonts contain printable **ASCII** characters **from 32** (Space) **to 127** (DEL), 96 chars total ([CHAR TABLE](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing))
+* Basic fonts contain printable **ASCII** characters **from 32** (SPACE) **to 127** (DEL), 96 chars total ([CHAR TABLE](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing))
 * Basic fonts support only **English** alphabet (A-Za-z), digits and special chars
 * Basic fonts are PSP projects with 96 frames, 1 layer in each frame named as corresponding symbols
 

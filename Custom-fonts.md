@@ -1,21 +1,21 @@
 ## Basic fonts
-* Basic fonts contain printable **ASCII** characters **from 32** (SPACE) **to 127** (DELETE), 96 chars total ([CHAR TABLE](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing))
-* Basic fonts support only **English** alphabet (A-Za-z), digits and special chars
-* Basic fonts are PSP projects with 96 frames, 1 layer in each frame named as corresponding symbols
+* Basic fonts contain printable **ASCII** characters **from 32** (SPACE) **to 127** (DELETE), 96 chars total ([CHAR TABLE](https://docs.google.com/spreadsheets/d/1ST6m7UxpTHY_zakYTzh5r-eCZ0AlFbp3a5J34Vjf__0/edit?usp=sharing)).
+* Basic fonts support only **English** alphabet (A-Za-z), digits and special chars.
+* Basic fonts are PSP projects with 96 frames, 1 layer in each frame named as corresponding symbols.
 
 How to create a **basic font**:
-1. Create a new project with **Basic font** template, specify the size from 4x4 to 64x64
+1. Create a new project with **Basic font** template, specify the size from 4x4 to 64x64.
 2. Draw all 96 symbols (each layer in each frame) with black color, use **layer name** indicating what symbol to draw (leave SPACE and DELETE symbols empty). Starting from the version 4.11, you can use any color you want.
-3. Save the project as PSP, name it as **Font_Name [Author_Name]**
+3. Save the project as PSP, name it as **Font_Name [Author_Name]**.
 4. Open **Text Tool** and import your font!
 
 ## Localized fonts
 You can create custom fonts with any symbols (hieroglyphs, for example).
-1. Create a new project with **Default font** template
-2. Create frames for each symbol (1 symbols = 1 frame)
-3. Draw symbols (each frame should contain the only layer with a symbol)
-4. Name layers as corresponding symbols (use Layer/Rename)
-5. Save the project as PSP, name it as **Font_Name [Author_Name]**
+1. Create a new project with **Default font** template.
+2. Create frames for each symbol (1 symbols = 1 frame).
+3. Draw symbols (each frame should contain the only layer with a symbol).
+4. Name layers as corresponding symbols (use Layer/Rename).
+5. Save the project as PSP, name it as **Font_Name [Author_Name]**.
 6. Open **Text Tool** and import your font!
 
 ## Special symbols

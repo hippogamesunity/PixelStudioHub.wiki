@@ -4,8 +4,8 @@
 * Basic fonts are PSP projects with 96 frames, 1 layer in each frame named as corresponding symbols
 
 How to create a **basic font**:
-1. Create a new project with **Basic font** template, specify the size from 4x4 to 64x64.
-2. Draw all 96 symbols (each layer in each frame), use **layer name** indicating what symbol to draw (leave SPACE and DELETE symbols empty)
+1. Create a new project with **Basic font** template, specify the size from 4x4 to 64x64
+2. Draw all 96 symbols (each layer in each frame) with black color, use **layer name** indicating what symbol to draw (leave SPACE and DELETE symbols empty). Starting from the version 4.11, you can use any color you want.
 3. Save the project as PSP, name it as **Font_Name [Author_Name]**
 4. Open **Text Tool** and import your font!
 

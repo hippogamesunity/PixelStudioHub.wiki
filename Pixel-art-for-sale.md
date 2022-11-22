@@ -1,4 +1,4 @@
-When uploading pixel art to **Pixel Network**, an author can mark it **'For sale'**. This means other users can contact the author about purchasing.
+When uploading pixel art to **Pixel Network**, authors can mark it **'For sale'**. This means other users can contact the author about purchasing.
 
 **Pixel Network** is not responsible for sale process, copyright questions and doesn't take any commission.
 

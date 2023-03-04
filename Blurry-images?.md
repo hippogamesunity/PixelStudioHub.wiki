@@ -1,1 +1,0 @@
-This issue relates to your image viewer (Gallery app or Facebook). It rescales a small pixel art with bilinear filtering. To avoid this, just rescale pixel art x2 x4 x8 when saving. Good luck!

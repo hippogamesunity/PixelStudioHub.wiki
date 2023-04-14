@@ -3,6 +3,6 @@
 
 * With **Cross-platform PRO** you can sync **PRO** across different stores and platforms via Pixel Network. For example, you can buy **PRO** on iOS and then activate it on Android and Windows. You'll need a Pixel Network account to sync **PRO**. Just sign-in to Pixel Network to link PRO CROSS with your account.
 
-### How to share PRO CROSS across different platforms
+### How to activate PRO CROSS on other devices or platforms
 * If you know your **login and password**, just sign-in to Pixel Network on other device.
 * If you was using **Sign-in with Apple / Google / Steam**, sign in to Pixel Network using this option, then navigate to your profile options and press `Get one-time code` (this feature was added in version 4.58). After receiving a one-time code, enter it on a new device.

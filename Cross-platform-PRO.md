@@ -5,4 +5,4 @@
 
 ### How to activate PRO CROSS on other devices or platforms
 * If you know your **login and password**, just sign-in to Pixel Network on other device.
-* If you was using **Sign-in with Apple / Google / Steam**, sign in to Pixel Network using this option, then navigate to your profile options and press `Get one-time code` (this feature was added in version 4.58). After receiving a one-time code you can sign in on a new device with `Sign in with one-time code` option.
+* If you was using **Sign-in with Apple / Google / Steam**, sign in to Pixel Network using this option, then navigate to your profile options and press `Get one-time code`. After receiving a one-time code you can sign in to Pixel Network on a new device with the `Sign in with one-time code` option.

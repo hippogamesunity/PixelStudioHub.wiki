@@ -2,7 +2,7 @@ Last updated 11/23/2021
 
 PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY
 
-**AGREEMENT TO TERMS / END USER AGREEMENT (EULA)**
+**END USER AGREEMENT (EULA)**
 
 These Terms and Conditions constitute a legally binding agreement made between you, whether personally or on behalf of an entity (“you”) and Hippo Games (“we,” “us” or “our”), concerning your access to and use of Pixel Studio for pixel art, Pixel Studio PRO for pixel art, Pixel Studio for pixel art (MacOS) mobile applications as well as any other media form, media channel, mobile webApp or mobile application related, linked, or otherwise connected thereto (collectively, the “App”). You agree that by accessing the App, you have read, understood, and agree to be bound by all of these Terms and Conditions Use. IF YOU DO NOT AGREE WITH ALL OF THESE TERMS and CONDITIONS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE APP AND YOU MUST DISCONTINUE USE IMMEDIATELY.  
 

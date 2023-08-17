@@ -17,4 +17,4 @@ You can create a new account and sign in using your login and password.
 - press **Sign out** button from your account page.
 ### How can I delete my account?
 - you can request account deletion inside the app (navigate to Pixel Network, open your account options, press `Update info`, press 3 dots at the right bottom, then select `Request account deletion`)
-- alternatively, you can can request account deletion by email (write an email to hippogamesunity@gmail.com, use your email linked to Pixel Network)
+- alternatively, you can request account deletion by email (write an email to hippogamesunity@gmail.com, use your email linked to Pixel Network)

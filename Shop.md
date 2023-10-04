@@ -6,6 +6,9 @@ With **Single-platform PRO** you can activate PRO on unlimited devices running o
 ### PRO CROSS (durable purchase)
 With **Cross-platform PRO** you can sync PRO across different stores and platforms via **Pixel Network**. For example, you can buy PRO on iOS and then activate it on Android and Windows. Can be linked with your **Pixel Network** account and restored via **Pixel Network**.
 
+### PRO CROSS GIFT (durable purchase)
+You can gift **Cross-platform PRO** to your friend by sharing a `gift key` obtained.
+
 ### NO ADS (durable purchase)
 **Disable ads** on the current device (the **Info-Slider** in the main menu won't be hidden). Can be restored on the same platform after new app installation. Can't be linked with your **Pixel Network** account.
 

@@ -1,7 +1,7 @@
-**Pixel Studio** will save all your purchases online and link them with your device ID hash. It will try to restore purchases on the first app launch.
+**Pixel Studio** saves all your purchases online and link them with your device ID hash. The app will try to restore purchases on the first launch.
 
 In addition:
-* If your purchase was saved to **Pixel Network**, just sign-in to **Pixel Network** again to restore **PRO**
+* If your purchase was linked with your **Pixel Network** account, just sign-in to **Pixel Network** again to restore **PRO**
 * Before restoring purchases, make sure that you are using the same Google/Apple account that was used for purchasing
 * For Android users: backup your files, delete and reinstall the app from Google Play. All your purchases will be synced by Google Play automatically only on the first app launch, on any device
 * On iOS just navigate to **Menu/Shop** and press **Restore** button

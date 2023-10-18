@@ -1,4 +1,4 @@
-**Pixel Studio** saves all your purchases online and link them with your device ID hash. The app will try to restore purchases on the first launch.
+**Pixel Studio** saves all your purchases online and accociates them with your device ID hash. The app will try to restore purchases on the first launch automatically.
 
 In addition:
 * If your purchase was linked with your **Pixel Network** account, just sign-in to **Pixel Network** again to restore **PRO**

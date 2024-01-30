@@ -23,7 +23,7 @@ All data is encrypted in transit. We don't share data with 3rd parties (ad and a
 
 ### Pixel Network
 Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can upload user generated content to Pixel Network to make it public. By doing this, users grant us the following permissions to:
-- display content inside and outside the app with attribution (including posting in social networks)
+- display content inside and outside the app with attribution (including sharing in social networks)
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to download content

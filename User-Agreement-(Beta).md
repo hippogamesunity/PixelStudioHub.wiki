@@ -18,6 +18,7 @@ The app collects the following information:
 - device ID, crash logs, user actions for analytics
 - user ID and public profile (depends on platform), email (when possible), OpenID (OAuth) for creating accounts in Pixel Network
 - gender, age, country, bio in user account details in Pixel Network (optional)
+
 All data is encrypted in transit. We don't share data with 3rd parties (ad and analytics platforms are not considered as 3rd parties).
 
 ### Pixel Network

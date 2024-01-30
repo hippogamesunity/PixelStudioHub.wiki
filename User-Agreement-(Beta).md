@@ -1,0 +1,58 @@
+This User Agreement regulates relationship between "us" ("Hippo Games", the developer of "Pixel Studio") and app "users".
+
+### Common
+
+"Pixel Studio" is an app for creating and editing pixel art images.
+We made "Pixel Studio" for personal and commercial use.
+"User generated content" is any content created by users in Pixel Studio by users (images, animations, fonts).
+User generated content (images) belongs to users (copyrights).
+The app provides in-app purchases and contains ads.
+
+The app can request permissions to:
+- show push notifications
+- access files on user devices
+- access files on Google Drive
+
+### Privacy policy
+The app collects the following information:
+- advertising ID for serving ads
+- device ID, crash logs, user actions for analytics
+- user ID (depends on platform), public profile, email (depends on platform), OAuth / OpenID for creating accounts in Pixel Network
+- gender, age, country, bio in Pixel Network account details (optional)
+
+### Pixel Network
+Pixel Network is a social community for pixel artists.
+Users can create accounts in Pixel Network (not required for app functionality).
+
+Users can upload user generated content to Pixel Network to make it public. By doing this, users grant us the following permissions to:
+- display content inside and outside the app with attribution (including posting in social networks)
+- use content in promotional and marketing materials
+- allow other users to share content (including social networks)
+- allow other users to download content
+
+Users can leave comments on others content in Pixel Network.
+
+Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com).
+
+We can remove reported content from Pixel Network, as well as other content we consider as inappropriate.
+
+Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other). Disallowed content in Pixel Network:
+- content made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
+- NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.
+- disrespective, abuse, discriminatory, racist and other destructive content
+- NPA (Not Pixel Art), including photos, traditional art, digital art
+
+### AI generated content
+"AI generated content" is any content created by AI ([Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
+Pixel Studio can be used to open, edit and save images created by AI. Such content is considered as "AI generated" and is not considered as "user generated".
+
+AI generated content is allowed to publish in Pixel Network (the "AI generated" label is required).
+
+
+Pixel Diffusion 
+
+Pixel Diffusion is a tool to generate images with AI by text prompts. We are not responsible for images created by AI, although we are responsible for moderation such content.
+AI generated content made in Pixel Diffusion does not belong to users (no matter if and how modified).
+AI generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
+
+

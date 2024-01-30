@@ -16,7 +16,7 @@ The app can request permissions to:
 The app collects the following information:
 - advertising ID for serving ads
 - device ID, crash logs, user actions for analytics
-- user ID (depends on platform), public profile, email (depends on platform), OAuth / OpenID for creating accounts in Pixel Network
+- user ID and public profile (depends on platform), email (when possible), OpenID (OAuth) for creating accounts in Pixel Network
 - gender, age, country, bio in Pixel Network account details (optional)
 
 ### Pixel Network

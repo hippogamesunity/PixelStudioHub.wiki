@@ -43,16 +43,14 @@ Pixel Network accounts can be terminated (banned) for posting disallowed content
 - NPA (Not Pixel Art), including photos, traditional art, digital art
 
 ### AI generated content
-"AI generated content" is any content created by AI ([Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
-Pixel Studio can be used to open, edit and save images created by AI. Such content is considered as "AI generated" and is not considered as "user generated".
-
+"AI generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
+AI generated content is not considered as "user generated".
+Pixel Studio can be used to open, edit and save AI generated content.
 AI generated content is allowed to publish in Pixel Network (the "AI generated" label is required).
 
-
-Pixel Diffusion 
-
+### Pixel Diffusion 
 Pixel Diffusion is a tool to generate images with AI by text prompts. We are not responsible for images created by AI, although we are responsible for moderation such content.
-AI generated content made in Pixel Diffusion does not belong to users (no matter if and how modified).
+AI generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified).
 AI generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
 
 

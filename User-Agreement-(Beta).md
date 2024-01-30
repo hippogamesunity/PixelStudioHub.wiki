@@ -30,11 +30,13 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 
 Users can also leave comments on others content in Pixel Network.
 
-Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider as inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other). Disallowed content in Pixel Network:
+Disallowed content in Pixel Network:
 - content made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
 - NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.
 - disrespective, abuse, discriminatory, racist and other destructive content
 - NPA (Not Pixel Art), including photos, traditional art, digital art
+
+Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider as inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 
 ### AI generated content
 "AI generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.

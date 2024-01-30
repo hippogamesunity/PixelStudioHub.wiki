@@ -26,7 +26,7 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 - display content inside and outside the app with attribution (including sharing in social networks)
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
-- allow other users to download content
+- allow other users to cache/download content
 
 Users can leave comments on others content in Pixel Network.
 

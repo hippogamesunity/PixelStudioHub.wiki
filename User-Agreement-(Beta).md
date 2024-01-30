@@ -1,11 +1,7 @@
 This User Agreement regulates relationship between "us" ("Hippo Games", the developer of "Pixel Studio") and app "users".
 
 ### Common
-"Pixel Studio" is an app for creating and editing pixel art images.
-We made "Pixel Studio" for personal and commercial use.
-"User generated content" is any content created by users in Pixel Studio by users (images, animations, fonts).
-User generated content (images) belongs to users (copyrights).
-The app provides in-app purchases and contains ads.
+"Pixel Studio" is an app for creating and editing pixel art images. We made "Pixel Studio" for personal and commercial use. "User generated content" is any content created by users in Pixel Studio by users (images, animations, fonts). User generated content (images) belongs to users (copyrights). The app provides in-app purchases and contains ads. The app can display extra content (promotional and marketing materials, weather forecasts).
 
 ### Permissions
 The app can request permissions to:

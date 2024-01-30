@@ -17,7 +17,7 @@ The app collects the following information:
 - advertising ID for serving ads
 - device ID, crash logs, user actions for analytics
 - user ID and public profile (depends on platform), email (when possible), OpenID (OAuth) for creating accounts in Pixel Network
-- gender, age, country, bio in Pixel Network account details (optional)
+- gender, age, country, bio in user account details in Pixel Network (optional)
 
 ### Pixel Network
 Pixel Network is a social community for pixel artists.

@@ -7,7 +7,7 @@ This User Agreement regulates the relationship between "us" ("Hippo Games", the 
 "User-generated content" is any kind of content created by users in Pixel Studio (images, animations, fonts). User-generated content belongs (copyrights) to users (authors).
 
 ### Permissions
-The app can request permissions to:
+The app can request permissions:
 - show push notifications
 - access files on user devices
 - access files on Google Drive
@@ -15,15 +15,15 @@ The app can request permissions to:
 ### Privacy policy
 The app collects the following information:
 - advertising ID for serving ads
-- device ID, crash logs, user actions for analytics
-- user ID and public profile (depends on platform), email (when possible), OpenID (OAuth) for creating accounts in Pixel Network
-- gender, age, country, bio in user account details in Pixel Network (optional)
+- device ID, crash logs and user actions for analytics
+- user ID and public profile (depending on platform), email (when possible) and OpenID (OAuth) for creating accounts in Pixel Network
+- gender, age, country and bio in user account details in Pixel Network (optional)
 
-All data is encrypted in transit. We don't share data with 3rd parties (ad and analytics platforms are not considered as 3rd parties).
+All data is encrypted in transit. We don't share data with third parties (ad and analytics platforms are not considered as third parties).
 
 ### Pixel Network
-Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can upload user-generated content to Pixel Network to make it public. By doing this, users grant us the following permissions to:
-- display content inside and outside the app with attribution (including sharing in social networks)
+Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can upload user-generated content to Pixel Network to make it public. By doing this, users grant us the following permissions:
+- display content inside and outside the app with attribution (including sharing on social networks)
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to cache/download content
@@ -34,15 +34,15 @@ Disallowed content in Pixel Network:
 - content made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
 - NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.
 - disrespective, abuse, discriminatory, racist and other destructive content
-- NPA (Not Pixel Art), including photos, traditional art, digital art
+- NPA (Not Pixel Art), including photos, traditional and digital art
 
-Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider as inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
+Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
-AI-generated content is not considered as "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to publish in Pixel Network (the "AI-generated" label is required).
+AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (the "AI-generated" label is required).
 
 ### Pixel Diffusion 
-Pixel Diffusion is a tool to generate images with AI by text prompts. We are not responsible for images created by AI, although we are responsible for moderation such content. AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
+Pixel Diffusion is a tool to generate images with AI using text prompts. We are not responsible for images created by AI, although we are responsible for moderating such content. AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
 
 

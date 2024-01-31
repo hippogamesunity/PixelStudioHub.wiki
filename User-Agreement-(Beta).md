@@ -27,6 +27,7 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to cache/download content
+- use for Deep Learning (AI), except cases when users flag it as "Disable Deep Learning"
 
 Users can also leave comments on others content in Pixel Network.
 

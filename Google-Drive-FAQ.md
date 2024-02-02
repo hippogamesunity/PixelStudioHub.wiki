@@ -3,7 +3,7 @@
 **Google Drive Sync** is a paid feature available with Pixel Studio PRO. It allows to synchronize (upload and download) files between different devices.
 
 ### What access scope does the app use?
-Pixel Studio uses unrestricted `https://www.googleapis.com/auth/drive.file` scope which allows the app to create new Drive files and modify existing files created by the app. Pixel Studio creates a new folder called `Pixel Studio` in your Drive root. Pixel Studio doesn't have access to your entire Drive, including files that you put to `Pixel Studio` folder manually.
+Pixel Studio uses unrestricted `drive.file` scope which allows the app to create new Drive files and modify existing files created by the app. Pixel Studio creates a new folder called `Pixel Studio` in your Drive root. Pixel Studio doesn't have access to your entire Drive, including files that you put to `Pixel Studio` folder manually.
 
 *Before Jan 2024, the app used restricted `drive` scope that allows accessing all files on you Drive. Google team has revoked this scope during reverefication.
 

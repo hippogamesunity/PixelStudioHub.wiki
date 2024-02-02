@@ -1,1 +1,1 @@
-The latest EU is available here https://github.com/hippogamesunity/PixelStudioHub/wiki/User-Agreement
+The latest UA is available here https://github.com/hippogamesunity/PixelStudioHub/wiki/User-Agreement

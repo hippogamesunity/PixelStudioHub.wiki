@@ -39,6 +39,8 @@ Disallowed content in Pixel Network:
 
 Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 
+Users can request account deletion inside the app or by contacting [hippogames.dev@gmail.com](mailto:hippogames.dev@gmail.com)
+
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (the "AI-generated" label is required).

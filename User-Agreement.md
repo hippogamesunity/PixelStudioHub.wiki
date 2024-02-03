@@ -4,7 +4,7 @@ This User Agreement regulates the relationship between "us" ("Hippo Games", the 
 "Pixel Studio" is an app for creating and editing pixel art images. We made "Pixel Studio" for personal and commercial use. The app provides in-app purchases, subscriptions and contains ads. The app can display extra content (promotional and marketing materials, weather forecasts).
 
 ### User-generated content
-"User-generated content" is any kind of content created by users in Pixel Studio (images, animations, fonts). User-generated content belongs (copyrights) to users (authors).
+"User-generated content" is any kind of content created by users in Pixel Studio (images, animations, fonts). User-generated content fully belongs to users (authors).
 
 ### Permissions
 The app can request permissions:
@@ -43,7 +43,7 @@ Users can request account deletion inside the app or by contacting [hippogamesun
 
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
-AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (the "AI-generated" label is required).
+AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network ("AI-generated" label is required).
 
 ### Pixel Diffusion 
 Pixel Diffusion is a tool to generate images with AI using text prompts. We are not responsible for images created by AI, although we are responsible for moderating such content. AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").

@@ -37,7 +37,7 @@ Disallowed content in Pixel Network:
 - disrespective, abuse, discriminatory, racist and other destructive content
 - NPA (Not Pixel Art), including photos, traditional and digital art
 
-Pixel Network has joned [Digital Millennium Copyright Act (DMCA)](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
+Pixel Network is compliant with [Digital Millennium Copyright Act (DMCA)](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
 
 Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 

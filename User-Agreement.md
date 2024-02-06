@@ -39,7 +39,7 @@ Disallowed content in Pixel Network:
 
 Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 
-Pixel Network follows [Digital Millennium Copyright Act](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
+Pixel Network has joned [Digital Millennium Copyright Act (DMCA)](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
 
 Users can request account deletion inside the app or by contacting [hippogamesunity@gmail.com](mailto:hippogamesunity@gmail.com)
 

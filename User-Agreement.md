@@ -29,7 +29,7 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 - allow other users to cache/download content
 - allow Deep Learning (AI), except cases when users flag it as "Disable Deep Learning"
 
-Users can publish animated images with and without audio content. Users should have appropriate license  or permission to use for audio content, if included.
+Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included.
 
 Users can also leave comments on others content in Pixel Network.
 

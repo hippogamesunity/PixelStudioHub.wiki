@@ -22,17 +22,20 @@ The app collects the following information:
 All data is encrypted in transit. We don't share data with third parties (ad and analytics platforms are not considered as third parties).
 
 ### Pixel Network
-Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can upload user-generated content to Pixel Network to make it public. By doing this, users grant us the following permissions:
+Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can publish user-generated content on Pixel Network and make it public. By doing this, users grant us the following permissions:
 - display content inside and outside the app with attribution (including sharing on social networks)
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to cache/download content
 - allow Deep Learning (AI), except cases when users flag it as "Disable Deep Learning"
 
+Users can publish animated images with and without audio content. Users should have appropriate license  or permission to use for audio content, if included.
+
 Users can also leave comments on others content in Pixel Network.
 
 Disallowed content in Pixel Network:
-- content made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
+- images made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
+- audio content that violates copyrights
 - NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.
 - disrespective, abuse, discriminatory, racist and other destructive content
 - NPA (Not Pixel Art), including photos, traditional and digital art

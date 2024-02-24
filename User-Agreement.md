@@ -50,7 +50,7 @@ Users can request account deletion inside the app or by contacting [hippogamesun
 
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
-AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network ("AI-generated" label is required).
+AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (`Made with AI` tag is required).
 
 ### NoAI tag
 The `NoAI` tag indicates that such content can't be used by AI systems, including `Deep Learning`. It works the same way as on other platforms like `ArtStation`. Please note that the `NoAI` tag doesn't provide any protection mechanisms, and your content will be still publicity accessible.

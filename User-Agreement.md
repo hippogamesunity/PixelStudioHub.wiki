@@ -27,7 +27,7 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to cache/download content
-- allow Deep Learning (AI), except cases when users flag it as "Disable Deep Learning"
+- allow Deep Learning (AI), except cases when users flag it as "Prohibit AI Deep Learning" (`NoAI` tag will be added)
 
 Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included.
 
@@ -52,7 +52,5 @@ Users can request account deletion inside the app or by contacting [hippogamesun
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network ("AI-generated" label is required).
 
-### Pixel Diffusion 
-Pixel Diffusion is a tool to generate images with AI using text prompts. We are not responsible for images created by AI, although we are responsible for moderating such content. AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
-
-
+### NoAI tag
+`NoAI` tag indicates that such contenct can't be used by AI systems. It works the same way as on other platforms like `ArtStation. Please note that `NoAI` tag doesn't provide any protection mechanisms, and your content will be still publicity accessible.

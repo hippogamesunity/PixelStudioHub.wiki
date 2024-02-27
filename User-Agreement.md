@@ -54,7 +54,7 @@ Users can report disallowed/inappropriate content in Pixel Network inside the ap
 ### 6.6 Selling arts
 Users can make user-generated content for sale. Our platform does not provide any financial instruments for selling content, users should contact authors directly for any questions.
 
-### 6.7 Selling arts
+### 6.7 Account deletion
 Users can request account deletion inside the app or by contacting [hippogamesunity@gmail.com](mailto:hippogamesunity@gmail.com)
 
 ## 7 AI-generated content

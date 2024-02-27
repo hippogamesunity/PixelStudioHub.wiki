@@ -1,18 +1,18 @@
 This User Agreement regulates the relationship between "us" ("Hippo Games", the developer of "Pixel Studio") and app "users".
 
-### Common
+## 1 Common
 "Pixel Studio" is an app for creating and editing pixel art images. We made "Pixel Studio" for personal and commercial use. The app provides in-app purchases, subscriptions and contains ads. The app can display extra content (promotional and marketing materials, weather forecasts).
 
-### User-generated content
+## 2 User-generated content
 "User-generated content" is any kind of content created by users in Pixel Studio (images, animations, fonts). User-generated content fully belongs to users (authors).
 
-### Permissions
+## 3 Permissions
 The app can request permissions:
 - show push notifications
 - access files on user devices
 - access files on Google Drive
 
-### Privacy policy
+## 5 Privacy policy
 The app collects the following information:
 - advertising ID for serving ads
 - device ID, crash logs and user actions for analytics
@@ -21,38 +21,45 @@ The app collects the following information:
 
 All data is encrypted in transit. We don't share data with third parties (ad and analytics platforms are not considered as third parties).
 
-### Pixel Network
-Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can publish user-generated content on Pixel Network and make it public. By doing this, users grant us the following permissions:
+## 6 Pixel Network
+Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can publish user-generated content on Pixel Network and make it public.
+
+### 6.1 Copyrights
+All copyrights remain with authors. Other users are not allowed to use your artworks in any ways (including modification, appropriation and selling), except sharing with attribution.
+
+### 6.2 DMCA
+Pixel Network is compliant with [Digital Millennium Copyright Act (DMCA)](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
+
+### 6.3 Granting permissions
+By publishing in Pixel Network, users grant us the following permissions:
 - display content inside and outside the app with attribution (including sharing on social networks)
 - use content in promotional and marketing materials
 - allow other users to share content (including social networks)
 - allow other users to cache/download content
 - allow Deep Learning (AI), except cases when users flag it as `Prohibit AI Deep Learning` (the [NoAI](https://github.com/hippogamesunity/PixelStudioHub/wiki/User-Agreement#noai-tag) tag will be added)
 
-All copyrights remain with authors. Other users are not allowed use your artworks in any ways (including modification, appropriation and selling), except sharing with attribution.
+### 6.4 Extra content
+Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included. Users can also leave comments on others content in Pixel Network.
 
-Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included.
-
-Users can also leave comments on others content in Pixel Network.
-
-Disallowed content in Pixel Network:
+### 6.5 Disallowed content in Pixel Network:
 - images made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
 - audio content that violates copyrights
 - NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.
 - disrespective, abuse, discriminatory, racist and other destructive content
 - NPA (Not Pixel Art), including photos, traditional and digital art
 
-Pixel Network is compliant with [Digital Millennium Copyright Act (DMCA)](https://github.com/hippogamesunity/PixelStudioHub/wiki/DMCA).
-
+### 6.5 Reporting
 Users can report disallowed/inappropriate content in Pixel Network inside the app or contacting us by email (hippogamesunity@gmail.com). We can remove reported content from Pixel Network, as well as other content we consider inappropriate. Pixel Network accounts can be terminated (banned) for posting disallowed content (images, comments and other).
 
+### 6.6 Selling arts
 Users can make user-generated content for sale. Our platform does not provide any financial instruments for selling content, users should contact authors directly for any questions.
 
+### 6.7 Selling arts
 Users can request account deletion inside the app or by contacting [hippogamesunity@gmail.com](mailto:hippogamesunity@gmail.com)
 
-### AI-generated content
+## 7 AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (`Made with AI` tag is required).
 
-### NoAI tag
+## 8 NoAI tag
 The `NoAI` tag indicates that such content can't be used by AI systems, including `Deep Learning`. It works the same way as on other platforms like `ArtStation`. Please note that the `NoAI` tag doesn't provide any protection mechanisms, and your content will be still publicity accessible.

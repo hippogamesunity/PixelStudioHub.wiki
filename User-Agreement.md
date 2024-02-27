@@ -29,6 +29,8 @@ Pixel Network is a social community for pixel artists. Users can create accounts
 - allow other users to cache/download content
 - allow Deep Learning (AI), except cases when users flag it as `Prohibit AI Deep Learning` (the [NoAI](https://github.com/hippogamesunity/PixelStudioHub/wiki/User-Agreement#noai-tag) tag will be added)
 
+All copyrights remain with authors. Other users are not allowed use your artworks in any ways (including modification, appropriation and selling), except sharing with attribution.
+
 Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included.
 
 Users can also leave comments on others content in Pixel Network.

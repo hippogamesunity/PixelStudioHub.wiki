@@ -41,7 +41,7 @@ By publishing in Pixel Network, users grant us the following permissions:
 ### 6.4 Extra content
 Users can publish animated images with and without audio content. Users should have appropriate license (or permission to use) for audio content, if included. Users can also leave comments on others content in Pixel Network.
 
-### 6.5 Disallowed content in Pixel Network:
+### 6.5 Disallowed content in Pixel Network
 - images made by other users (reposted, reuploaded, modified, with/without attribution, appropriated/stolen)
 - audio content that violates copyrights
 - NSFW (Not Safe For Work) content the viewer may not wish to be seen viewing in a public, formal or controlled environment. NSFW content may contain violence, pornography, profanity, nudity, slurs or other potentially disturbing subject matter.

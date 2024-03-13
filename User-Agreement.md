@@ -21,6 +21,8 @@ The app collects the following information:
 
 All data is encrypted in transit. We don't share data with third parties (ad and analytics platforms are not considered as third parties).
 
+Users can request account deletion (refer to 6.7 for more info).
+
 ## 6 Pixel Network
 Pixel Network is a social community for pixel artists. Users can create accounts in Pixel Network (not required for app functionality). Users can publish user-generated content on Pixel Network and make it public.
 

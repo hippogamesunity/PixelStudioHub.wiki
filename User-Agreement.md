@@ -58,7 +58,6 @@ Users can make user-generated content for sale. Our platform does not provide an
 ### 6.7 Account deletion
 Users can request account deletion inside the app or by contacting [hippogamesunity@gmail.com](mailto:hippogamesunity@gmail.com). To request account deletion inside the app do the following steps: sign in to Pixel Network, open your profile and press `Options`, then select `Update info` and press `3 dots` at the bottom right.
 
-
 ## 7 AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (`Made with AI` tag is required).

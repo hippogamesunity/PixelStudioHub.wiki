@@ -18,3 +18,6 @@ This may happen if you manually put files to `Pixel Studio` folder outside of th
 
 ### How can I manually add files to `Pixel Studio` folder on my Drive?
 You can put files to `Pixel Studio` folder on you device (find Storage location) and then perform Google Drive Backup / Sync.
+
+### How to fix "404 Not Found" error?
+Visit Google Drive website and find `Pixel Studio` folder. Create a backup if needed. Delete the folder and clean Trash. Return to Pixel Studio app, press 3 dots near Google Drive button, sign out and sign in again. Retry Google Drive Sync/Backup.

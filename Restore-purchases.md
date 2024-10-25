@@ -1,11 +1,11 @@
 ### Pixel Network
 If your purchase was linked with your **Pixel Network** account, just sign-in to **Pixel Network** again to restore **PRO**.
 
-### Google Play and Microsoft Store
+### Google Play, App Store and Microsoft Store
 Pixel Studio automatically restores any products the user owns during the first initialization following reinstallation.
 
 ### App Store and Steam
-Users should press `Restore` button from `Menu / Shop` to restore all purchases previously made.
+Users can press `Restore` button from `Menu / Shop` to restore all purchases previously made.
 
 ### Notes
 * Before restoring purchases, make sure that you are using the same Google / Apple / Microsoft account that was used for purchasing.

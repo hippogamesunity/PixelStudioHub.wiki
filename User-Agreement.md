@@ -57,8 +57,8 @@ Users can make user-generated content for sale. Our platform does not provide an
 
 ### 6.7 Account deletion
 Users can request account deletion inside the app by completing the following steps:
-1. open Pixel Network from the Main menu
-2. sign in to Pixel Network
+1. open Pixel Network from the `Main` menu
+2. `sign in` to Pixel Network
 3. open your profile and press `Options`
 4. select `Update info` and the press `3 dots` at the bottom right
 

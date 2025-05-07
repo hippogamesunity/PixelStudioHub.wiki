@@ -18,7 +18,7 @@ You can create custom fonts with any symbols (hieroglyphs, for example).
 5. Save the project as PSP, name it as **Font_Name [Author_Name]**.
 6. Open **Text Tool** and import your font!
 
-For example, refer to [rus7x7](https://raw.githubusercontent.com/hippogamesunity/PixelStudioHub/refs/heads/master/Fonts/rus7x7.psp) font.
+As an example, you can download [rus7x7](https://github.com/hippogamesunity/PixelStudioHub/blob/master/Fonts/rus7x7.psp) font.
 
 ## Special symbols
 Pixel Studio supports **UTF-16** symbols starting from 3.50 version. If a required symbol is not supported/displayed by the input field, you can use HEX values to name layers that correspond to the symbol. For example, you can enter ߷ ('NKO SYMBOL GBAKURUNEN') with 3 supported  ways: **0x07F7**, **U+07F7** or **\u07F7**.

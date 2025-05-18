@@ -20,7 +20,7 @@ _Applicability: use this template for making funny things._
 
 How to create a clickable button:
 - create a separate layer and draw a button
-- rename the layer and add meta data to it's name, for example `Button [Action=GoTo(5)] [Action=Sound(Pop)]`.
+- rename the layer and add meta data to its' name, for example `Button [Action=GoTo(5)] [Action=Sound(Pop)]`.
 
 Meta data format:
 - `[Action=XXX(YYY)]`, where `XXX` is _Action_ and `YYY` is _Parameter_.

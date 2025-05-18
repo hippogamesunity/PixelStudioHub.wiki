@@ -1,14 +1,35 @@
-### Simple
-**"Simple"** is a generic template with a natural structure: a **Project** is a set of **Animation Clips**, each **Animation Clip** is a set of **Frames**, each **Frame** contains independent set of **Layers**.
+### Simple Template
+**Simple Template** is suitable for simple projects and will be convenient for novice users. It enables separate toolbars for animation and layers. The set of layers is arbitrary for each frame.
 
 _Applicability: use this template in most cases._
 
-### Advanced
-**"Advanced"** is a layer-driven template: a **Project** is a set of **Layers**, each **Layer** is a set of **Animation Clips**, each **Animation Clip** is a set of **Frames**. Thus, when you add, delete, rename or merge layers, this affects all **Frames** of all **Animation Clips**. This template is less flexible than **"Simple"**, but more consistent. By the way, Aseprite has the same project structure.
+### Advanced Template
+**Advanced Template** is suitable for making complex animations. It enables <b>Animation Timeline</b> for both animation and layers, and supports linking layers. The set of layers is fixed across all frames.
 
-_Applicability: use this template if you're focused on animations with constant number of layers._
+_Applicability: use this template if you're focused on complex animations with a constant number of layers._
 
 ### Basic font
-**"Basic font"** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as the symbol it corresponds. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.
+**"Basic Font"** template contains 96 frames for creating [basic fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as the symbol it corresponds. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.
 
-_Applicability: use this template when making **Fonts**._
+_Applicability: use this template for making **Fonts**._
+
+### Interactive Animation Template
+**Interactive Animation Template** is suitable for making interactive animations. It's based on **Simple Template**. You can create clickable buttons and assign actions for them. Supported by the app version 5.19 and newer.
+
+_Applicability: use this template for making funny things._
+
+How to create a clickable button:
+- create a separate layer and draw a button
+- rename the layer and add meta data to it's name, for example `Button [Action=GoTo(5)] [Action=Sound(Pop)]`.
+
+Meta data format:
+- `[Action=XXX(YYY)]`, where `XXX` is _Action_ and `YYY` is _Parameter_.
+
+Supported actions:
+- `GoTo`, the parameter should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.
+- `Sound`, the parameter is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). `Example: [Action=Sound(Pop)]`.
+
+You can specify multiple actions for a single button.
+
+To preview interactive animations, press **Menu / Preview**. You can publish interactive animations in **Pixel Network**.
+

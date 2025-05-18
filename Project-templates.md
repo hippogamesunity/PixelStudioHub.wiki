@@ -11,7 +11,7 @@ _Applicability: use this template if you're focused on complex animations with a
 ### Basic font
 **"Basic Font"** template contains 96 frames for creating [custom fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts). Each layer is named as the symbol it corresponds to. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.
 
-_Applicability: use this template for making **Fonts**._
+_Applicability: use this template for making fonts._
 
 ### Interactive Animation Template
 **Interactive Animation Template** is suitable for making interactive animations. It's based on **Simple Template**. You can create clickable buttons and assign actions for them. Supported by the app version 5.19 and newer.

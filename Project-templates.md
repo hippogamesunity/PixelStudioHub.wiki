@@ -9,7 +9,7 @@ _Applicability: use this template in most cases._
 _Applicability: use this template if you're focused on complex animations with a constant number of layers._
 
 ### Basic font
-**"Basic Font"** template contains 96 frames for creating [custom fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts), each layer is named as the symbol it corresponds. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.
+**"Basic Font"** template contains 96 frames for creating [custom fonts](https://github.com/hippogamesunity/PixelStudioHub/wiki/Custom-fonts). Each layer is named as the symbol it corresponds to. After drawing all symbols and saving the project as PSP you'll be able to import it from **Fonts** window.
 
 _Applicability: use this template for making **Fonts**._
 

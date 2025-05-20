@@ -16,7 +16,7 @@ _Applicability: use this template for making fonts._
 ### Interactive Animation Template
 **Interactive Animation Template** is suitable for making interactive animations. It's based on **Simple Template**. You can create clickable buttons and assign actions for them. Interactive Animations are supported only by Pixel Studio (5.19 and newer) and Pixel Network (5.19 and newer). This feature will not work when saving to GIF or other formats except `psp/psx`.
 
-_Applicability: use this template for making funny things._
+_Applicability: use this template for publishing funny things in Pixel Network._
 
 How to create a clickable button:
 - create a separate layer and draw a button

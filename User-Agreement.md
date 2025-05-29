@@ -14,7 +14,7 @@ The app can request permissions:
 
 ## 5 Privacy policy
 The app collects the following information:
-- advertising ID for serving ads
+- advertising ID for serving ads (the FREE version only)
 - device ID, crash logs and user actions for analytics
 - user ID and public profile (depending on platform), email (when possible) and OpenID (OAuth) for creating accounts in Pixel Network
 - gender, age, country and bio in user account details in Pixel Network (optional)

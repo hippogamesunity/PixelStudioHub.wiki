@@ -29,6 +29,11 @@ Supported actions:
 - `GoTo`, the parameter should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.
 - `Sound`, the parameter is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). `Example: [Action=Sound(Pop)]`.
 
+Planned features:
+- Sound FX library
+- Custom sounds
+- New actions?
+
 You can specify multiple actions for a single button.
 
 To preview interactive animations, press **Menu / Preview**. You can publish interactive animations in **Pixel Network**.

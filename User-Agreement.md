@@ -64,6 +64,11 @@ Users can request account deletion inside the app by completing the following st
 
 Please contact [hippogamesunity@gmail.com](mailto:hippogamesunity@gmail.com) for any issues.
 
+### 6.8 Uploads deletion
+To reduce storage size used by Pixel Network and search optimization, unpopular uploads may be automatically deleted based on the following criterias:
+- "Liked" count < 10 and uploaded more than 1 year ago
+- Size > 128 KB, "Liked" count < 20 and uploaded more than 3 months ago
+
 ## 7 AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". Pixel Studio can be used to open, edit and save AI-generated content. AI-generated content is allowed to be published in Pixel Network (`Made with AI` tag is required).

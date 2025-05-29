@@ -32,4 +32,5 @@ Supported actions:
 You can specify multiple actions for a single button.
 
 To preview interactive animations, press **Menu / Preview**. You can publish interactive animations in **Pixel Network**.
+The main idea for this template was originally suggested by BFX. You can also suggest your ideas about new features for Interactive Animation Template in our [Discord](https://discord.gg/EMzmAmM).
 

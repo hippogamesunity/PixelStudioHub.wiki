@@ -23,12 +23,12 @@ How to create a clickable button:
 - rename the layer and add meta data to its' name, for example `Button [Action=GoTo(5)] [Action=Sound(Pop)]`.
 
 Meta data format:
-- `[TTT=AAA(PPP)]`, where `TTT` is _Type_, `AAA` is _Action_ and `PPP` is _Parameter_.
+- `[TYPE=ACTION(PARAMETER)]`
 
 Supported _Types_:
 - `Button` defines a button, the animation will be paused until the user clicks on it.
 - `Action` works the same as button.
-- `Script` performs an action without user interaction (can be used to switch frames or play sounds)
+- `Script` performs an action without user interaction (can be used to switch frames or play sounds).
 
 Supported _Actions_:
 - `GoTo`, the parameter should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.

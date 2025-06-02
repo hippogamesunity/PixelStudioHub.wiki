@@ -25,14 +25,14 @@ How to create a clickable button:
 Meta data format:
 - `[TYPE=ACTION(PARAMETER)]`
 
-Supported _Types_:
+Supported values for `TYPE`:
 - `Button` defines a button, the animation will be paused until the user clicks on it.
 - `Action` works the same as button.
 - `Script` performs an action without user interaction (can be used to switch frames or play sounds).
 
-Supported _Actions_:
-- `GoTo`, the parameter should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.
-- `Sound`, the parameter is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). `Example: [Action=Sound(Pop)]`.
+Supported values for `ACTION`:
+- `GoTo`, `PARAMETER` should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.
+- `Sound`, `PARAMETER` is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). `Example: [Action=Sound(Pop)]`.
 
 Planned features:
 - Sound FX library

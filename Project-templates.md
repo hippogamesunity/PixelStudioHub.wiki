@@ -32,7 +32,7 @@ Supported values for `TYPE`:
 
 Supported values for `ACTION`:
 - `GoTo`, `PARAMETER` should be an integer value that refers to an existing frame index. Example: `[Action=GoTo(5)]`.
-- `Sound`, `PARAMETER` is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). `Example: [Action=Sound(Pop)]`.
+- `Sound`, `PARAMETER` is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). Example: `[Action=Sound(Pop)]`.
 
 Planned features:
 - Sound FX library

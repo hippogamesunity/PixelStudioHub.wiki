@@ -1,4 +1,4 @@
-For most platforms, the operaing system (OS) creates a sandboxed (isolated) path for each app to store files, and each app has permissions to only access its' own path. You will see **Pixel Studio** working folder when saving files and browsing files from **Gallery**.
+For most platforms, the operaing system (OS) creates a sandboxed (isolated) path for each app to store files, and each app has permissions to only access its' own path. You will see **Pixel Studio** working folder when saving/opening files from **Storage**.
 
 ## Information for Android users:
 Your working folder is

@@ -1,0 +1,28 @@
+### What are scripts?
+Scripts are sets of instructions used to create interactive animations. For example, you can create clickable buttons and assign actions for them.
+
+### Where do scripts work?
+Scripts work only inside Pixel Studio and Pixel Network starting from the version `5.30`. You can't export scripts to `GIF` and other image formats, except `PSP/PSX`.
+
+### Why do I need script?
+Well, you can create funny things and publish them on `Pixel Network`.
+
+### What project templates support scripts?
+As scripts are attached to layers unique for each frame, they are supported in `Simple Template` only.
+
+### How to use scrips?
+- Open `Layers` toolbar
+- Select a layer
+- Open `Layer` menu
+- Press `Script manager`
+- Create a new script with `Script builder`
+
+### What does a script consist of?
+- `Trigger` defines how the script is executed
+	- `Script` is executed autmatically when the animation reaches the selected frame
+	- `Button` is executed when the button is pressed
+- `Action` defines what happens the script is executed
+	- `Stop` stops the animation (can be used to stop the animation to allow users to press buttons)
+	- `Jump` resumes the animation from the desired frame (can be used to move across the animation and create independent loops)
+	- `Sound` plays an audio clip
+- `Parameter` defines a factor for actions like `frame index` or `sound name`

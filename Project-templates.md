@@ -31,7 +31,7 @@ Supported values for `TYPE`:
 - `Script` performs an action without user interaction (can be used to switch frames or play sounds).
 
 Supported values for `ACTION`:
-- `GoTo`, `PARAMETER` should be an integer value that refers to an existing frame index, starting from 1. Example: `[Action=GoTo(5)]`.
+- `GoTo`, `PARAMETER` should be an integer value that refers to an existing frame index, **starting from 0**. Example: `[Action=GoTo(5)]`.
 - `Sound`, `PARAMETER` is a sound name (available sound names: `Cash`, `Event`, `Pop`, `Toggle`). Example: `[Action=Sound(Pop)]`.
 
 Planned features:

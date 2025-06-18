@@ -22,7 +22,10 @@ As scripts are attached to layers unique for each frame, they are supported in `
 	- `Script` is executed autmatically when the animation reaches the selected frame
 	- `Button` is executed when the button is pressed
 - `Action` defines what happens the script is executed
-	- `Stop` stops the animation (can be used to stop the animation to allow users to press buttons)
-	- `Jump` resumes the animation from the desired frame (can be used to move across the animation and create independent loops)
-	- `Sound` plays an audio clip
+	- `StopAnimation`: stop the animation (can be used to stop the animation to allow users to press buttons)
+	- `JumpToFrame`: resume the animation from the desired frame (can be used to move across the animation and create independent loops)
+	- `PlaySound`: play an audio clip from Sound Library
+	- `PlaySoundFromWeb`: download an audio clip from URL and play
+	- `Vibrate`: vibrate (when supported)
+	- `ShowMessage`: show text message
 - `Parameter` defines a factor for actions like `frame index` or `sound name`

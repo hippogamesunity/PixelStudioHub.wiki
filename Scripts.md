@@ -35,4 +35,4 @@ Create your own story, dialogs, comics, games, or maybe piano players and DJ des
 
 ### Tips
 - Layers containing scripts are marked with the green `</>` label
-- If a layer contains scripts, you can open Script Manager by pressing the layer name
+- If a layer contains scripts, you can open Script Manager just by pressing its' name

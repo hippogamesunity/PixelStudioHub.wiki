@@ -20,7 +20,7 @@ As scripts are attached to layers unique for each frame, they are supported in `
 ### What does a script consist of?
 - `Trigger` defines how the script is executed
 	- `Script` is executed autmatically when the animation reaches the selected frame
-	- `Button` is executed when the button is pressed
+	- `Button` is executed when the button is pressed (the button rect is calculated from the current layer as containing pixels)
 - `Action` defines what happens when the script is executed
 	- `StopAnimation`: stop the animation (can be used to stop the animation to allow users to press buttons)
 	- `JumpToFrame`: resume the animation from the desired frame (can be used to move across the animation and create independent loops)

@@ -34,5 +34,5 @@ As scripts are attached to layers unique for each frame, they are supported in `
 Create your own story, dialogs, comics, games, or maybe piano players and DJ desks =)
 
 ### Tips
-- layers containing scripts are marked with the green `</>` label
-- if a layer contains scripts, you can open Script Manager by pressing the layer name
+- Layers containing scripts are marked with the green `</>` label
+- If a layer contains scripts, you can open Script Manager by pressing the layer name

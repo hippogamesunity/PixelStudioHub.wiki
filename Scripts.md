@@ -29,3 +29,6 @@ As scripts are attached to layers unique for each frame, they are supported in `
 	- `Vibrate`: vibrate (when supported)
 	- `ShowMessage`: show text message
 - `Parameter` defines a factor for actions like `frame index` or `sound name`
+
+### What's next?
+Create your own story, dialogs, comics, games, or maybe piano players and DJ desks =)

@@ -26,6 +26,7 @@ As scripts are attached to layers unique for each frame, they are supported in `
 	- `JumpToFrame`: resume the animation from the desired frame (can be used to move across the animation and create independent loops)
 	- `PlayAudio`: play an audio clip from Sound Library
 	- `PlayAudioFromInternet`: download an audio clip from URL and play
+	- `StopAudio`: stop all audio playing
 	- `Vibrate`: vibrate (when supported)
 	- `ShowMessage`: show text message
 - `Parameter` defines a factor for actions like `frame index` or `sound name`

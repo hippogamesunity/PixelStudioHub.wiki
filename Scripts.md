@@ -31,6 +31,12 @@ As scripts are attached to layers unique for each frame, they are supported in `
 	- `ShowMessage`: show text message
 - `Parameter` defines a factor for actions like `frame index` or `sound name`
 
+### How to preview scripts?
+- press Menu / Preview
+- preview when uploading to Pixel Network
+
+_Playing animations from `Animation` panel runs them as usually, with no scripts._
+
 ### What's next?
 Create your own story, dialogs, comics, games, or maybe piano players and DJ desks =)
 

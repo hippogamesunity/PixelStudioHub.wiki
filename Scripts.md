@@ -28,7 +28,7 @@ As scripts are attached to layers unique for each frame, they are supported in `
 	- `PlayAudioFromInternet`: download an audio clip from URL and play
 	- `StopAudio`: stop all audio playing
 	- `Vibrate`: vibrate (when supported)
-	- `ShowMessage`: show text message
+	- `ShowMessage`: show a text message
 - `Parameter` defines a factor for actions like `frame index` or `sound name`
 
 ### How to preview scripts?

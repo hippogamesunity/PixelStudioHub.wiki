@@ -13,7 +13,7 @@ The app can request permissions:
 - access files on Google Drive
 
 ## 5 Privacy policy
-The app collects the following information:
+Depending on `App Tracking Transparency` and `GDPR` user choise, the app may collect the following information:
 - advertising ID for serving ads (the FREE version only)
 - device ID, crash logs and user actions for analytics
 - user ID and public profile (depending on platform), email (when possible) and OpenID (OAuth) for creating accounts in Pixel Network

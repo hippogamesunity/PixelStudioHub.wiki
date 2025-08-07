@@ -9,7 +9,7 @@ When your device is connected to PC, don't forget to:
 * enable USB File Transfer (Charging option may be selected by default)
 
 Open Explorer and select your phone's internal storage. The path can be like this:
-* _This PC\YOUR_PHONE_NAME\Internal shared storage\Android\data\com.PixelStudio\files_
+* _This PC\YOUR_PHONE_NAME\Internal shared storage\Android\data\com.PixelStudio\files_ (important folders are Tabs and Storage)
 
 Note that **Pixel Studio** files will be deleted when uninstalling the app.
 Please refer to [Storage updates in Android 11](https://github.com/hippogamesunity/PixelStudioHub/wiki/Storage-updates-in-Android-11) for more info.

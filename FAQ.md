@@ -11,4 +11,4 @@ Please refer to the [Restore purchases](https://github.com/hippogamesunity/Pixel
 - use **Fill** tool or **Roll** tool with empty color (zero alpha).
 
 ### My app is crashing on start
-Please refer to the [Locating files](https://github.com/hippogamesunity/PixelStudioHub/wiki/Locating-files) section. Find and backup your files (**Storage** and **Tabs**).
+Please refer to the [Locating files](https://github.com/hippogamesunity/PixelStudioHub/wiki/Locating-files) section. Find and backup your files (**Storage** and **Tabs**). After making backup, delete and reinstall the app. Restore files if needed.

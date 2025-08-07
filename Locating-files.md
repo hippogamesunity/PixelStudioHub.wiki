@@ -34,7 +34,8 @@ For more info about iOS **File Sharing** please refer to Apple [documentation](h
 Unfortunately, I don't know if there is a way to use **File Sharing** feature on **Windows PC**. At least I'm not able to transfer my files directlry from iPad to Windows 10.
 
 ## Information for Windows and macOS users:
-Pixel Studio stores all files in '_Pictures/Pixel Studio_' (on both Windows and macOS). Simply use Explorer/Finder to access it!
+* **Storage** location is `Pictures/Pixel Studio` (on both Windows and macOS). Simply use Explorer/Finder to access it!
+* **Tabs** location is `C:\Users\[USER]\AppData\LocalLow\Hippo Games\Pixel Studio\Tabs`.
 
 ## Restoring backups
 If **Backup** feature is enabled from **Settings**, **Pixel Studio** will save backups to '_Pixel Studio/Backup_' folder. To restore any backup, simply open it, or move **PSP** file to working **Pixel Studio** folder using any file manager.

@@ -17,4 +17,4 @@ If you are a copyright owner, authorized to act on behalf of one, or authorized 
 
 5. Provide your full legal name and your electronic or physical signature, if applicable.
 
-Deliver this Notice, with all items completed, to Pixel Network’s Designated Copyright Agent by email hippogamesunit@gmail.com
+Deliver this Notice, with all items completed, to Pixel Network’s Designated Copyright Agent by email hippogamesunity@gmail.com

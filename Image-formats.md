@@ -32,7 +32,7 @@
 * **TGA** (LOSSLESS compression, works acceptably well for simpler images, such as icons, cartoons and line drawings)
 * **PSD** (user by Adobe Photoshop, LOSSLESS compression, layers supported, no animation, no layer effects)
 * **EXR** (a high-dynamic range, multi-channel raster file format created by ILM)
-* **ASE** (used by Aseprite, only for reading)
+* **ASEPRITE** (Aseprite format)
 
 More info about each format:
 * **PSP (Pixel Studio Project)** is a proprietary format used by Pixel Studio. It's a JSON string containing information about project, clips, frames, layers and each layer's action history. I have plans to make a public specification in the future.
